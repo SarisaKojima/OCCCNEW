@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Old Chiangmai Cultural Center</title>
+    <link rel="icon" href="https://oldchiangmai.com/wp-content/uploads/2025/03/3.png" type="image/png">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=IBM+Plex+Sans+Thai:wght@100;200;300;400;500;600;700&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/Fab+.css">
+</head>
+<body class="px-2 sm:px-5">
+
+    <div class="border-l-2 border-r-2 border-b-2 border-black">
+
+       <header class="fixed top-0 z-50 bg-cover bg-center left-2 right-2 sm:left-5 sm:right-5 border-l-2 border-r-2 border-black border-b-2 md:border-b-0 bg-clip-border" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');">
+            <div class="px-4 lg:px-8 py-3 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <a href="#" class="nav-link-home"><img src="https://oldchiangmai.com/wp-content/uploads/2025/03/3.png" alt="Logo" class="h-16 md:h-20 w-auto"></a>
+                    <div>
+                        <h1 class="font-heading text-base md:text-lg leading-tight">OLD CHIANGMAI</h1>
+                        <h2 class="font-heading text-base md:text-lg leading-tight">CULTURAL</h2>
+                        <h2 class="font-heading text-base md:text-lg leading-tight">CENTER</h2>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center gap-4 lg:gap-6">
+                    <div class="flex items-center gap-4 text-2xl">
+                        <a href="https://www.google.com/maps/place/%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/@18.7721947,98.9775327,17z/data=!4m10!1m2!2m1!1z4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5Mw!3m6!1s0x30da30707126c48d:0xd1745bfec3160e06!8m2!3d18.7721947!4d98.9801076!15sCoUB4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5M5IBC2V2ZW50X3ZlbnVl4AEA!16s%2Fg%2F11b6nmt8wj?entry=ttu&g_ep=EgoyMDI1MDgyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="hover:opacity-70"><img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-18.png" alt="Map Icon" class="h-7 w-auto"></a> 
+                        <a href="tel:0951450296" class="hover:opacity-70"><img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-19.png" alt="Phone Icon" class="h-6 w-auto"></a>
+                        <a href="https://www.facebook.com/OldChiangmaiCulturalCenter/?locale=th_TH" target="_blank" rel="noopener noreferrer" class="hover:opacity-70"><img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-20.png" alt="Facebook Icon" class="h-6 w-auto"></a>
+                        <a href="https://www.instagram.com/explore/locations/419501823/suny-wathnthrrm-cheiynghim/" target="_blank" rel="noopener noreferrer" class="hover:opacity-70"><img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-21.png" alt="Instagram Icon" class="h-6 w-auto"></a>
+                    </div>
+                    <a href="Khantoke-reservation.html" class="font-bold hover:text-brand-red flex items-center gap-2">
+                        <span data-lang-key="header_book_now">BOOK NOW</span>
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-22.png" alt="Booking Icon" class="h-3 w-auto">
+                    </a>
+                    <div class="flex border-2 border-brand-dark rounded-full overflow-hidden">
+                        <button id="lang-en" class="px-4 py-1.5 text-sm font-bold transition-colors duration-300">EN</button>
+                        <button id="lang-th" class="px-4 py-1.5 text-sm font-bold transition-colors duration-300 font-thai">ไทย</button>
+                    </div>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="hamburger-button" class="text-brand-dark" aria-label="Open menu">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+          <div class="hidden md:block border-t-2 border-b-2 border-black">
+                <nav class="flex justify-center font-body">
+                    <a href="index.html" id="menu-home" class="py-4 px-3 font-bold hover:text-brand-cream hover:bg-brand-dark border-l-2 border-r-2 border-black nav-link-home" data-lang-key="nav_home">HOME</a>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle py-4 px-3 flex font-bold hover:text-brand-cream hover:bg-brand-dark items-center gap-1 border-r-2 border-black">
+                            <span data-lang-key="nav_about_us">ABOUT US</span> <span>▾</span>
+                        </button>
+                        <div class="dropdown-menu absolute bg-cover bg-center border border-black shadow-lg w-48 z-10" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');">
+                            <a href="About Us.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase border-b border-black/20" data-lang-key="nav_about_us_about">About Us</a>
+                             <a href="Gallery.html" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_service_gallery">Gallery</a>
+                            <a href="eco-practice.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase border-b border-black/20" data-lang-key="nav_about_us_eco">Eco Practice</a>
+                            <a href="contact-us.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase" data-lang-key="nav_about_us_contact">Contact Us</a>
+                        </div>
+                    </div>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle py-4 px-3 flex items-center gap-1 font-bold hover:text-brand-cream hover:bg-brand-dark border-r-2 border-black">
+                            <span data-lang-key="nav_experience">EXPERIENCE</span> <span>▾</span>
+                        </button>
+                        <div class="dropdown-menu absolute bg-cover bg-center border border-black shadow-lg w-56 z-10" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');">
+                            <a href="Experience.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase border-b border-black/20" data-lang-key="fab_experience">Experience</a>
+                            <a href="Khantoke Dinner.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase border-b border-black/20" data-lang-key="nav_experience_khantoke_ex">Khantoke Dinner</a>
+                            <a href="lanna-dance.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase border-b border-black/20" data-lang-key="nav_experience_dance">Lanna Dance</a>
+                            <a href="workshop-Reservation.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase border-b border-black/20" data-lang-key="nav_experience_workshop">Cultural Workshop</a>
+                            <a href="Festival.html" class="block font-bold hover:text-brand-cream hover:bg-brand-dark px-4 py-2 uppercase" data-lang-key="nav_experience_festivals">Festivals</a>
+                        </div>
+                    </div>
+                   <div class="relative dropdown">
+                        <button class="dropdown-toggle py-4 px-3 flex items-center gap-1 font-bold hover:text-brand-cream hover:bg-brand-dark border-r-2 border-black">
+                            <span data-lang-key="nav_reservation">RESERVATION</span> <span>▾</span>
+                        </button>
+                        <div class="dropdown-menu absolute bg-cover bg-center border border-black shadow-lg w-56 z-10" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');">
+                            <a href="Khantoke-reservation.html" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_reservation_khantoke">KHAN TOKE DINNER RESERVATION</a>
+                           <a href="workshop-Reservation.html" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_reservation_workshop">WORKSHOP RESERVATION</a>
+                            <a href="https://www.airbnb.com/experiences/5975715?location=Chiang+Mai%2C+Thailand&currentTab=experience_tab&federatedSearchId=ef2c4b08-8057-44d4-9000-cd166f480102&sectionId=3f25238a-caea-4e74-85a7-af7f4454cdc9&s=67&unique_share_id=ce8fb76b-28a2-4192-b941-7619155f4268" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase" data-lang-key="nav_reservation_dance_workshop">DANCE CLASS WORKSHOP</a>
+                        </div>
+                    </div>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle py-4 px-3 flex items-center gap-1 font-bold hover:text-brand-cream hover:bg-brand-dark border-r-2 border-black">
+                            <span data-lang-key="nav_service">SERVICE</span> <span>▾</span>
+                        </button>
+                        <div class="dropdown-menu absolute bg-cover bg-center border border-black shadow-lg w-56 z-10" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');">
+                            <a href="service.html?service=khantoke" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_service_khantoke_dinner">KHANTOKE DINNER</a>
+                             <a href="service.html?service=varun" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_service_varun_market">VARUN MARKET</a>
+                             <a href="service.html?service=euang" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_service_euang_kam_sai">EUANG KAM SAI</a>
+                             <a href="service.html?service=workshop" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_service_workshop_simple">WORKSHOP</a>
+                             <a href="service.html?service=venue" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_service_venue_rental">VENUE RENTAL</a>
+                            <a href="service.html?service=event" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_service_event_single">EVENT</a>
+                             <a href="service.html?service=catering" class="block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase" data-lang-key="nav_service_catering">CATERING</a>
+                          </div>            
+                    </div>
+                    <div class="relative dropdown">
+                        <button class="dropdown-toggle py-4 px-3 flex items-center gap-1 font-bold hover:text-brand-cream hover:bg-brand-dark border-r-2 border-black">
+                            <span data-lang-key="nav_venue">VENUE</span> <span>▾</span>
+                        </button>
+                        <div class="dropdown-menu absolute bg-cover bg-center border border-black shadow-lg w-56 z-10" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');">
+                            <a href="venue.html?venue=kuang" class="venue-header-nav block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_venue_kuang" data-target-venue="kuang">Kuang Hong Kham</a>
+                            <a href="venue.html?venue=sala" class="venue-header-nav block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_venue_sala" data-target-venue="sala">Sala</a>
+                            <a href="venue.html?venue=hawmook" class="venue-header-nav block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_venue_hawmook" data-target-venue="hawmook">Haw Mook</a>
+                            <a href="venue.html?venue=huenpae" class="venue-header-nav block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_venue_huenpae" data-target-venue="huenpae">Huen Pae</a>
+                            <a href="venue.html?venue=hawnak" class="venue-header-nav block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_venue_hawnak" data-target-venue="hawnak">Haw Nak</a>
+                            <a href="venue.html?venue=sawhong" class="venue-header-nav block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_venue_sawhong" data-target-venue="sawhong">Saw-Hong House</a>
+                            <a href="venue.html?venue=haiya" class="venue-header-nav block px-4 py-2 font-bold hover:text-brand-cream hover:bg-brand-dark uppercase border-b border-black/20" data-lang-key="nav_venue_haiya" data-target-venue="haiya">Haiya Garden</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <div id="mobile-menu-overlay" class="md:hidden fixed inset-0 z-40 bg-black bg-opacity-50 transition-opacity duration-300 ease-in-out opacity-0 pointer-events-none"></div>
+        <div id="mobile-menu" class="md:hidden fixed top-0 right-0 h-full w-4/5 max-w-xs z-50 shadow-lg p-6 flex flex-col transition-transform duration-300 ease-in-out transform translate-x-full bg-white" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.png'); background-size: cover; background-position: center;">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="font-heading text-2xl text-brand-dark">MENU</h2>
+                <button id="close-menu-button" class="text-brand-dark" aria-label="Close menu">
+                    <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="flex flex-col space-y-2 flex-grow overflow-y-auto">
+                <a href="index.html" class="p-3 text-xl font-bold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors nav-link-home" data-lang-key="nav_home">HOME</a>
+                
+                <div class="w-full">
+                    <a href="#" id="mobile-about-us-toggle" class="accordion-toggle-button w-full flex justify-between items-center p-3 text-xl font-bold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors">
+                        <span data-lang-key="nav_about_us">ABOUT US</span>
+                        <svg id="mobile-about-us-arrow" class="w-5 h-5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </a>
+                    <div id="mobile-about-us-submenu" class="submenu-content pl-4 mt-1 space-y-1">
+                        <a href="About Us.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_about_us_about">About Us</a>
+                         <a href="Gallery.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_gallery">Gallery </a>
+                        <a href="eco-practice.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_about_us_eco">Eco Practice</a>
+                        <a href="contact-us.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_about_us_contact">Contact Us</a>
+                    </div>
+                </div>
+
+                <div class="w-full">
+                    <a href="#" id="mobile-experience-toggle" class="accordion-toggle-button w-full flex justify-between items-center p-3 text-xl font-bold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors">
+                        <span data-lang-key="nav_experience">EXPERIENCE</span>
+                        <svg id="mobile-experience-arrow" class="w-5 h-5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </a>
+                    <div id="mobile-experience-submenu" class="submenu-content pl-4 mt-1 space-y-1">
+                        <a href="Experience.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="fab_experience">Experience</a>
+                        <a href="Khantoke Dinner.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_experience_khantoke_ex">Khantoke Dinner</a>
+                        <a href="lanna-dance.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_experience_dance">Lanna Dance</a>
+                        <a href="workshop-Reservation.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_experience_workshop">Cultural Workshop</a>
+                        <a href="Festival.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_experience_festivals">Festivals</a>
+                    </div>
+                </div>
+                 <div class="w-full">
+                    <a href="#" id="mobile-reservation-toggle" class="accordion-toggle-button w-full flex justify-between items-center p-3 text-xl font-bold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors">
+                        <span data-lang-key="nav_reservation">RESERVATION</span>
+                        <svg id="mobile-reservation-arrow" class="w-5 h-5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </a>
+                    <div id="mobile-reservation-submenu" class="submenu-content pl-4 mt-1 space-y-1">
+                        <a href="Khantoke-reservation.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_reservation_khantoke" >Khan Toke Dinner Reservation</a>
+                        <a href="workshop-Reservation.html" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors"data-lang-key="nav_reservation_workshop">Workshop Reservation</a>
+                        <a href="https://www.airbnb.com/experiences/5975715?location=Chiang+Mai%2C+Thailand&currentTab=experience_tab&federatedSearchId=ef2c4b08-8057-44d4-9000-cd166f480102&sectionId=3f25238a-caea-4e74-85a7-af7f4454cdc9&s=67&unique_share_id=ce8fb76b-28a2-4192-b941-7619155f4268" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_reservation_dance_workshop">Dance Class Workshop</a>
+                    </div>
+                </div>
+                <div class="w-full">
+                    <a href="#" id="mobile-service-toggle" class="accordion-toggle-button w-full flex justify-between items-center p-3 text-xl font-bold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors">
+                        <span data-lang-key="nav_service">SERVICE</span>
+                        <svg id="mobile-service-arrow" class="w-5 h-5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </a>
+                    <div id="mobile-service-submenu" class="submenu-content pl-4 mt-1 space-y-1">
+                        <a href="service.html?service=khantoke" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_khantoke_dinner">KHANTOKE DINNER</a>
+                          <a href="service.html?service=varun" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_varun_market">VARUN MARKET</a>
+                          <a href="service.html?service=euang" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_euang_kam_sai">EUANG KAM SAI</a>
+                          <a href="service.html?service=workshop" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_workshop_simple">WORKSHOP</a>
+                          <a href="service.html?service=venue" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_venue_rental">VENUE RENTAL</a>
+                          <a href="service.html?service=event" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_event_single">EVENT</a>
+                          <a href="service.html?service=catering" class="block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_service_catering">CATERING</a>
+                      </div>
+                </div>
+                
+                <div class="w-full">
+                    <a href="#" id="mobile-venue-toggle" class="accordion-toggle-button w-full flex justify-between items-center p-3 text-xl font-bold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors">
+                        <span data-lang-key="nav_venue">VENUE</span>
+                        <svg id="mobile-venue-arrow" class="w-5 h-5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </a>
+                     <div id="mobile-venue-submenu" class="submenu-content pl-4 mt-1 space-y-1">
+                        <a href="venue.html?venue=kuang" class="venue-header-nav block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_venue_kuang" data-target-venue="kuang">Kuang Hong Kham</a>
+                        <a href="venue.html?venue=sala" class="venue-header-nav block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_venue_sala" data-target-venue="sala">Sala</a>
+                        <a href="venue.html?venue=hawmook" class="venue-header-nav block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_venue_hawmook" data-target-venue="hawmook">Haw Mook</a>
+                        <a href="venue.html?venue=huenpae" class="venue-header-nav block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_venue_huenpae" data-target-venue="huenpae">Huen Pae</a>
+                        <a href="venue.html?venue=hawnak" class="venue-header-nav block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_venue_hawnak" data-target-venue="hawnak">Haw Nak</a>
+                        <a href="venue.html?venue=sawhong" class="venue-header-nav block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_venue_sawhong" data-target-venue="sawhong">Saw-Hong House</a>
+                        <a href="venue.html?venue=haiya" class="venue-header-nav block p-2 text-lg font-semibold hover:text-brand-red hover:bg-brand-yellow/20 rounded-lg transition-colors" data-lang-key="nav_venue_haiya" data-target-venue="haiya">Haiya Garden</a>
+                    </div>
+                </div>
+            </nav>
+            <div class="pt-6 border-t-2 border-brand-dark/20 mt-6">
+                <a href="Khantoke-reservation.html" class="font-bold hover:text-brand-red flex items-center justify-center gap-2 p-3 text-xl hover:bg-brand-yellow/20 rounded-lg transition-colors">
+                    <span data-lang-key="header_book_now">BOOK NOW</span>
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-22.png" alt="Booking Icon" class="h-3 w-auto">
+                </a>
+                
+                <div class="flex items-center justify-center gap-6 text-2xl mt-4">
+                    <a href="https://www.google.com/maps/place/%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/@18.7721947,98.9775327,17z/data=!4m10!1m2!2m1!1z4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5Mw!3m6!1s0x30da30707126c48d:0xd1745bfec3160e06!8m2!3d18.7721947!4d98.9801076!15sCoUB4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5M5IBC2V2ZW50X3ZlbnVl4AEA!16s%2Fg%2F11b6nmt8wj?entry=ttu&g_ep=EgoyMDI1MDgyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-18.png" alt="Map Icon" class="h-7 w-auto">
+                    </a> 
+                    <a href="tel:0951450296" class="hover:opacity-70">
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-19.png" alt="Phone Icon" class="h-6 w-auto">
+                    </a>
+                    <a href="https://www.facebook.com/OldChiangmaiCulturalCenter/?locale=th_TH" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-20.png" alt="Facebook Icon" class="h-6 w-auto">
+                    </a>
+                    <a href="https://www.instagram.com/explore/locations/419501823/suny-wathnthrrm-cheiynghim/" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-21.png" alt="Instagram Icon" class="h-6 w-auto">
+                    </a>
+                </div>
+            </div>
+            <div class="mt-auto pt-6">
+                <div class="flex border-2 border-brand-dark rounded-full overflow-hidden w-full">
+                    <button id="lang-en-mobile" class="w-1/2 px-4 py-2 text-sm font-bold transition-colors duration-300">EN</button>
+                    <button id="lang-th-mobile" class="w-1/2 px-4 py-2 text-sm font-bold transition-colors duration-300 font-thai">ไทย</button>
+                </div>
+            </div>
+        </div>
+
+
+      <div id="main-content-wrapper">
+            <main class="mt-0">
+               <section id="home-desktop" class="hidden md:hidden lg:grid lg:grid-cols-4 divide-y-2 lg:divide-y-0 lg:divide-x-2 divide-brand-dark border-b-2 border-brand-dark lg:h-[400px] xl:h-[600px]">
+    <div class="h-full flex flex-col justify-start px-8 pt-5 pb-8 bg-contain bg-center text-white bg-brand-pink bg-cover" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/03/Untitled-26-February-BE-2568-14.47-24-e1750812027404.png');">
+        <div class="text-left flex flex-col gap-4">
+            <h1 class="font-heading text-4xl md:text-6xl lg:text-4xl pb-5 text-black leading-tight" data-lang-key="hero_title_1">
+                INNOVATIVE<br>CULTURAL<br>COMMUNITY
+            </h1>
+            <div>
+                <a href="workshop-Reservation.html" class="inline-block px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase text-xs md:text-sm lg:text-base transition-colors duration-300 bg-[#E56B9A] text-black border-brand-dark hover:text-[#E56B9A] hover:bg-brand-dark mt-2" data-lang-key="hero_btn_1">BOOK WORKSHOP</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="h-full bg-contain bg-center text-white bg-cover" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/03/Untitled-26-February-BE-2568-14.47-19-e1741797308966.png');"></div>
+
+    <div class="h-full flex flex-col justify-start px-8 pt-5 pb-8 bg-contain bg-center text-white bg-brand-green bg-cover" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/03/Untitled-26-February-BE-2568-14.47-20-e1750812617100.png');">
+        <div class="text-left">
+            <h1 class="font-heading text-4xl md:text-6xl lg:text-4xl pb-5 text-black leading-tight" data-lang-key="hero_title_2">THE FIRST<br>KHANTOKE DINNER<br>SINCE 1971</h1>
+            <a href="Khantoke-reservation.html" class="inline-block px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase text-sm lg:text-base transition-colors duration-300 bg-[#2A7F62] text-black border-brand-dark hover:text-[#2A7F62] hover:bg-brand-dark mt-2" data-lang-key="hero_btn_2">BOOK NOW</a>
+        </div>
+    </div>
+
+    <div class="h-full flex flex-col justify-start px-8 pt-5 pb-8 bg-contain bg-center text-white bg-brand-yellow bg-cover" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/03/Untitled-26-February-BE-2568-14.47-5-e1750813038128.png');">
+        <div class="text-left">
+            <h1 class="font-heading text-4xl md:text-6xl lg:text-4xl pb-5 text-black leading-tight" data-lang-key="hero_title_3">AUTHENTIC<br>LANNA<br>TRADITIONAL<br>DANCE</h1>
+            <a href="https://www.airbnb.com/experiences/5975715?location=Chiang+Mai%2C+Thailand&currentTab=experience_tab&federatedSearchId=ef2c4b08-8057-44d4-9000-cd166f480102&sectionId=3f25238a-caea-4e74-85a7-af7f4454cdc9&s=67&unique_share_id=ce8fb76b-28a2-4192-b941-7619155f4268" class="inline-block px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase text-xs md:text-sm lg:text-base transition-colors duration-300 bg-[#F0B95A] text-black border-brand-dark hover:text-[#F0B95A] hover:bg-brand-dark mt-2" data-lang-key="hero_btn_3">BOOK DANCE CLASS</a>
+        </div>
+    </div>
+</section>
+
+                <section id="home-ipad" class="hidden md:grid lg:hidden grid-cols-1 divide-y-2 divide-brand-dark">
+                    <div class="p-4 text-center border-b-2 border-brand-dark bg-brand-yellow bg-cover bg-center flex flex-col items-center justify-center" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/Untitled-26-February-BE-2568-14.47-19-copy-scaled.png'); min-height:120px;">
+                        <div class="flex flex-col items-center justify-center">
+                            <h2 class="font-heading text-6xl sm:text-7xl text-brand-cream leading-none !text-left" style="margin-bottom:0;">54</h2>
+                            <p class="font-heading text-lg sm:text-2xl text-brand-cream mt-0 !text-left" data-lang-key="hero_mobile_anniversary" style="margin-top:0;">YEARS ANNIVERSARY</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 divide-x-2 divide-brand-dark">
+                        <div class="p-4 flex flex-col justify-between text-white">
+                            <h1 class="font-heading text-lg sm:text-3xl py-3 text-black" data-lang-key="hero_title_1">INNOVATIVE<br>CULTURAL<br>COMMUNITY</h1>
+                            <div class="flex justify-center mt-1">
+                                <a href="workshop-Reservation.html" class="inline-block w-auto text-center px-4 py-1.5 rounded-full border-2 font-bold tracking-wider uppercase text-xs sm:text-sm sm:px-6 sm:py-2 transition-colors duration-300 bg-[#E56B9A] text-black border-brand-dark hover:text-[#E56B9A] hover:bg-brand-dark" data-lang-key="hero_btn_1">BOOK WORKSHOP</a>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/hearder-01-e1751069635187.png" alt="Woman weaving bamboo" class="w-full h-full object-cover min-h-[180px]">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 divide-x-2 divide-brand-dark">
+                        <div>
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/header03-e1751070281392.png" alt="People eating" class="w-full h-full object-cover min-h-[180px]">
+                        </div>
+                        <div class="p-4 flex flex-col justify-between text-dark">
+                            <h3 class="font-heading text-lg sm:text-3xl py-3 text-black" data-lang-key="hero_title_2">THE FIRST<br>KHANTOKE DINNER<br>SINCE 1971</h3>
+                            <div class="flex justify-center mt-1">
+                                <a href="Khantoke-reservation.html" class="inline-block w-auto text-center px-4 py-1.5 rounded-full border-2 font-bold tracking-wider uppercase text-xs sm:text-sm sm:px-6 sm:py-2 transition-colors duration-300 bg-[#2A7F62] text-black border-brand-dark hover:text-[#2A7F62] hover:bg-brand-dark" data-lang-key="hero_btn_2">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 divide-x-2 divide-brand-dark">
+                        <div class="p-4 flex flex-col justify-between text-brand-dark">
+                            <h3 class="font-heading text-lg sm:text-3xl py-3 text-black" data-lang-key="hero_title_3">AUTHENTIC<br>LANNA<br>TRADITIONAL<br>DANCE</h3>
+                            <div class="flex justify-center mt-1">
+                                <a href="workshop-Reservation.html" class="inline-block w-auto text-center px-4 py-1.5 rounded-full border-2 font-bold tracking-wider uppercase text-xs transition-colors duration-300 bg-[#F0B95A] text-black border-brand-dark hover:text-[#F0B95A] hover:bg-brand-dark" data-lang-key="hero_btn_3">BOOK DANCE CLASS</a>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/header04-e1751070353764.png" alt="Lanna dancer" class="w-full h-full object-cover min-h-[180px]">
+                        </div>
+                    </div>
+                </section>
+
+                <section id="home-mobile" class="md:hidden grid grid-cols-1 divide-y-2 divide-brand-dark">
+                    <div class="p-4 text-center bg-brand-yellow bg-cover bg-center flex flex-col items-center justify-center" style="background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/Untitled-26-February-BE-2568-14.47-19-copy-scaled.png'); min-height:120px;">
+        <div class="flex flex-col items-center justify-center">
+            <h2 class="font-heading text-6xl text-brand-cream leading-none !text-left" style="margin-bottom:0;">54</h2>
+            <p class="font-heading text-lg text-brand-cream mt-0 !text-left" data-lang-key="hero_mobile_anniversary" style="margin-top:0;">YEARS ANNIVERSARY</p>
+        </div>
+    </div>
+                    <div class="grid grid-cols-2 divide-x-2 divide-brand-dark">
+                        <div class="p-4 flex flex-col justify-between text-white">
+                            <h1 class="font-heading text-lg sm:text-xl py-3 text-black" data-lang-key="hero_title_1">INNOVATIVE<br>CULTURAL<br>COMMUNITY</h1>
+                            <div class="flex justify-center mt-1">
+                                <a href="https://www.airbnb.com/experiences/5858859?location=Chiang+Mai%2C+Thailand&currentTab=experience_tab&federatedSearchId=8069c5d1-3d90-4fea-babb-60889316efca&searchId=54775736-d518-4059-a34c-019002eb334e&sectionId=9d32bd2d-671a-4952-8d00-8d6d74296f40&s=67&unique_share_id=587c3669-292d-4e4c-8ac1-70930c7ea268" class="inline-block w-auto text-center px-4 py-1.5 rounded-full border-2 font-bold tracking-wider uppercase text-xs transition-colors duration-300 bg-[#E56B9A] text-black border-brand-dark hover:text-[#E56B9A] hover:bg-brand-dark" data-lang-key="hero_btn_1">BOOK WORKSHOP</a>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/hearder-01-e1751069635187.png" alt="Woman weaving bamboo" class="w-full h-full object-cover min-h-[180px]">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 divide-x-2 divide-brand-dark">
+                        <div>
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/header03-e1751070281392.png" alt="People eating" class="w-full h-full object-cover min-h-[180px]">
+                        </div>
+                        <div class="p-4 flex flex-col justify-between text-dark">
+                            <h3 class="font-heading text-lg sm:text-xl py-3 text-black" data-lang-key="hero_title_2">THE FIRST<br>KHANTOKE DINNER<br>SINCE 1971</h3>
+                            <div class="flex justify-center mt-1">
+                                <a href="Khantoke-reservation.html" class="inline-block w-auto text-center px-4 py-1.5 rounded-full border-2 font-bold tracking-wider uppercase text-xs transition-colors duration-300 bg-[#2A7F62] text-black border-brand-dark hover:text-[#2A7F62] hover:bg-brand-dark" data-lang-key="hero_btn_2">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 divide-x-2 divide-brand-dark">
+                        <div class="p-4 flex flex-col justify-between text-brand-dark">
+                            <h3 class="font-heading text-lg sm:text-xl py-3 text-black" data-lang-key="hero_title_3">AUTHENTIC<br>LANNA<br>TRADITIONAL<br>DANCE</h3>
+                            <div class="flex justify-center mt-1">
+                                <a href="https://www.airbnb.com/experiences/5975715?location=Chiang+Mai%2C+Thailand&currentTab=experience_tab&federatedSearchId=ef2c4b08-8057-44d4-9000-cd166f480102&sectionId=3f25238a-caea-4e74-85a7-af7f4454cdc9&s=67&unique_share_id=ce8fb76b-28a2-4192-b941-7619155f4268" class="inline-block w-auto text-center px-4 py-1.5 rounded-full border-2 font-bold tracking-wider uppercase text-xs transition-colors duration-300 bg-[#F0B95A] text-black border-brand-dark hover:text-[#F0B95A] hover:bg-brand-dark" data-lang-key="hero_btn_3">BOOK DANCE CLASS</a>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/header04-e1751070353764.png" alt="Lanna dancer" class="w-full h-full object-cover min-h-[180px]">
+                        </div>
+                    </div>
+                </section>
+                
+                <section id="about" class="grid grid-cols-1 lg:grid-cols-3 divide-y-2 lg:divide-y-0 lg:divide-x-2 divide-brand-dark border-b-2 border-brand-dark">
+                    <div class="lg:col-span-1 hidden lg:block">
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/Untitled-26-February-BE-2568-14.47-19-e1741797308966.png" alt="Old Chiangmai Building Illustration" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="lg:col-span-1 flex flex-col text-brand-dark">
+                        <div class="p-8">
+                            <h3 class="font-heading text-2xl text-center" data-lang-key="anniversary_title">54 YEARS ANNIVERSARY</h3>
+                            <p class="font-body text-lg text-center" data-lang-key="anniversary_promo">5% Discount Promo Code</p>
+                            <div class="flex mt-2 border-2 border-brand-dark bg-transparent max-w-xs mx-auto">
+                                <span id="promo-code" class="p-2 font-bold tracking-widest flex-grow text-center">HBD54</span>
+                                <button id="copy-code-btn" class="bg-brand-dark text-white px-4 py-2 font-body text-sm hover:bg-black" data-lang-key="anniversary_copy_code">COPY CODE</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/3-1-e1741777391562.png" alt="Northern Thai Food" class="w-full h-auto object-cover border-y-2 border-brand-dark">
+                        </div>
+                        <div class="p-8 text-center flex-grow flex flex-col justify-center">
+                            <h3 class="font-heading text-3xl" data-lang-key="anniversary_main_title">54 YEARS<br>ANNIVERSARY</h3>
+                            <p class="font-body mt-4 mb-6 max-w-md mx-auto" data-lang-key="anniversary_desc">Celebrating 54 Years of Sharing Northern Thai Culture with Over 3 Million Guests from Around the World at Old Chiangmai Cultural Center.</p>
+                            <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center">
+                                <a href="About Us.html" class="inline-block px-4 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="anniversary_btn_about">ABOUT US</a>
+                                <a href="Khantoke-reservation.html" class="inline-block px-4 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="header_book_now">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-1 flex flex-col">
+                        <div class="flex-grow">
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2023/02/Old-ChiangMai-About-Us-5-e1741354655695.webp" alt="Vintage Khantoke Dinner" class="w-full h-full object-cover min-h-[300px]">
+                        </div>
+                        <div class="text-center py-2 border-y-2 border-brand-dark">
+                            <p class="font-body text-xs tracking-wider px-2" data-lang-key="anniversary_caption">THE FIRST COMMERCIAL KHANTOKE DINNER PREMIER IN 1970</p>
+                        </div>
+                        <div class="flex-grow">
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/6B84BCE6-3749-44E2-BA4F-42819B734CF9.jpg" alt="Modern Khantoke Dinner" class="w-full h-full object-cover min-h-[300px]">
+                        </div>
+                    </div>
+                </section>
+                
+                <section id="khantoke" class="grid grid-cols-1 lg:grid-cols-2 lg:divide-x-2 divide-brand-dark border-b-2 border-brand-dark">
+                    <div class="p-6 md:p-12 flex flex-col justify-center order-2 lg:order-1 border-t-2 border-brand-dark lg:border-t-0">
+                     <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl text-brand-dark" data-lang-key="khantoke_title">KHANTOKE: THE HEART OF LANNA DINING</h2>
+                     <p class="font-body my-6 text-brand-dark" data-lang-key="khantoke_desc">
+                        At the core of our dining experience is the khantoke, a round, low table crafted from the finest teak wood, embodying the essence of traditional Northern Thai craftsmanship. Each table is meticulously coated in Shan lacquer, known as Urushi, giving it a lustrous finish that not only protects but also adds to its beauty. This piece of furniture is not just a place to dine; it's a symbol of Lanna culture's elegance and attention to detail, inviting guests to come together in a shared, authentic experience that honors Thailand's rich heritage.
+                        </p>
+                        <div class="mt-4">
+                            <a href="Khantoke Dinner.html" class="inline-block px-4 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="khantoke_btn">KHANTOKE DINNER</a>
+                        </div>
+                    </div>
+                    <div class="bg-brand-green order-1 lg:order-2">
+                        <div class="flex flex-col h-full">
+                        <div class="flex-grow">
+                            <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-1-e1742063910362.png" alt="Large Khantoke Dish" class="w-full h-full object-cover min-h-[300px]">
+                        </div>
+                        <div class="grid grid-cols-5 gap-0 border-t-2 border-brand-dark">
+                            <div class="col-span-2 border-r-2 border-brand-dark flex justify-center items-center">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-13.png" alt="Dining Illustration" class="w-full h-full object-cover object-center">
+                            </div>
+                            <div class="col-span-3">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/2554-02-21-10-17-52_0353-scaled-e1741357775223.jpg" alt="People Dining" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </section>
+                
+                <section id="lanna-heritage" class="grid grid-cols-1 md:grid-cols-2 md:divide-x-2 divide-brand-dark border-b-2 border-brand-dark">
+                    <div class="p-8 md:p-12 flex flex-col justify-center">
+                        <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl text-brand-dark" data-lang-key="lanna_heritage_title">LANNA HERITAGE PERFORMING ARTS</h2>
+                        <p class="font-body my-6 text-brand-dark" data-lang-key="lanna_heritage_desc">
+                            Discover the rare and refined Lanna dance, a cultural treasure that has thrived for hundreds of years in Northern Thailand. At the Old Chiangmai Cultural Center, we celebrate this enduring art form with performances that capture the spirit and history of the Lanna people. Experience the beauty of these traditional dances firsthand.
+                        </p>
+                        <div class="mt-4">
+                             <a href="lanna-dance.html" class="inline-block px-4 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-brand-dark border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="lanna_heritage_btn">LANNA DANCE</a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="grid grid-cols-3 h-full divide-x-2 divide-brand-dark">
+                            <div class="flex flex-col">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-5-e1750807760127.png" alt="Lanna Dancers in costume" class="w-full h-auto object-cover border-b-2 border-brand-dark grow">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-8-e1750807921703.png" alt="Candle Dance" class="w-full h-auto object-cover grow">
+                            </div>
+                            <div class="flex flex-col">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-6-e1750807537342.png" alt="Lanna Woman Illustration" class="w-full h-auto object-cover border-b-2 border-brand-dark grow">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-3-1-e1741884209822.png" alt="Group performance" class="w-full h-auto object-cover border-b-2 border-brand-dark grow">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-14.png" alt="Mountain Goat" class="w-full h-auto object-cover grow">
+                            </div>
+                            <div class="flex flex-col">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-4-e1741884427344.png" alt="Grand Lanna Performance" class="w-full h-auto object-cover border-b-2 border-brand-dark grow">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-15-e1750807587531.png" alt="Sword Dance" class="w-full h-auto object-cover border-b-2 border-brand-dark grow">
+                                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-7-e1750801257785.png" alt="Another dance" class="w-full h-auto object-cover grow">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="services" class="border-b-2 border-brand-dark">
+                    <div class="p-8 md:p-6 text-left border-b-2 border-brand-dark">
+                        <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl text-brand-dark" data-lang-key="service_title">OUR SERVICE</h2>
+                    </div>
+                    <div class="p-6 md:p-8 text-left border-b-2 border-brand-dark">
+                        <p class="font-body my-6 text-brand-dark" data-lang-key="service_desc">
+                            Besides Khantoke Dinner, our versatile venue offers a variety of services, including rental spaces for weddings, private parties, and corporate events. Let us handle all your catering needs and add a touch of Thai flavor to your special occasion. Whether you're looking for a unique venue for your next event or just want to indulge in the flavors and traditions of northern Thailand, Old Chiangmai Cultural Center has something for everyone.
+                        </p>
+                        <div class="mt-4 flex flex-col sm:flex-row justify-left gap-4 sm:gap-8">
+                            <a href="service.html" class="inline-block text-center px-8 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="service_btn_service">SERVICE</a>
+                            <a href="venue.html?venue=kuang" class="inline-block text-center px-8 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-brand-dark border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="service_btn_venue">VENUE</a>
+                        </div>
+                    </div>
+                    <div class="w-full py-8">
+                        <div class="relative w-full max-w-[300px] sm:max-w-[600px] lg:max-w-[900px] xl:max-w-[1200px] mx-auto">
+                            <button id="service-prev" class="absolute left-0 top-1/2 -translate-y-1/2 z-20 bg-[#DFC08E] border-2 border-brand-dark rounded-full w-12 h-12 flex items-center justify-center shadow-lg hover:bg-[#b98d3e] transition duration-200 disabled:opacity-50 disabled:cursor-not-allowed" aria-label="Previous" disabled="">
+                                <svg class="w-7 h-7 text-brand-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M15 19l-7-7 7-7" />
+                                </svg>
+                            </button>
+                            <button id="service-next" class="absolute right-0 top-1/2 -translate-y-1/2 z-20 bg-[#DFC08E] border-2 border-brand-dark rounded-full w-12 h-12 flex items-center justify-center shadow-lg hover:bg-[#b98d3e] transition duration-200" aria-label="Next">
+                                <svg class="w-7 h-7 text-brand-dark" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+
+                           <div id="service-carousel" class="overflow-hidden">
+                               <div class="flex items-stretch transition-transform duration-500">
+
+                                   <div class="service-card-wrapper flex flex-col text-center w-[300px] flex-shrink-0 px-2 transition-opacity duration-300">
+                                       <div class="border border-brand-dark rounded-lg h-full flex flex-col bg-white overflow-hidden relative">
+                                           <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/459398076_10161311777961335_1588774867379499715_n.jpg" alt="Euang Kam Sai" class="service-card-img w-full h-48 object-cover">
+                                           <div class="p-6 flex flex-col flex-grow bg-[url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.png')] bg-cover">
+                                               <h3 class="font-heading text-xl" data-lang-key="service_item_1_title">EUANG KAM SAI</h3>
+                                               <p class="font-body text-sm mt-2 flex-grow" data-lang-key="service_item_1_desc">AUTHENTIC NORTHERN THAI RESTAURANT</p>
+                                               <div class="mt-auto pt-4">
+                                                   <a href="https://readthecloud.co/euang-kam-sai/" class="inline-block px-4 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="service_item_1_btn">GO TO SITE</a>
+                                               </div>
+                                           </div>
+                                       </div>
+                                   </div>
+                               
+                                   <div class="service-card-wrapper flex flex-col text-center w-[300px] flex-shrink-0 px-2 transition-opacity duration-300">
+                                       <div class="border border-brand-dark rounded-lg h-full flex flex-col bg-white overflow-hidden relative">
+                                          <img src="https://oldchiangmai.com/wp-content/uploads/2023/02/Old-ChiangMai-Home-4.webp" alt="Wedding" class="service-card-img w-full h-48 object-cover">
+                                           <div class="p-6 flex flex-col flex-grow bg-[url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.png')] bg-cover">
+                                               <h3 class="font-heading text-xl" data-lang-key="service_item_2_title">WEDDING</h3>
+                                               <p class="font-body text-sm mt-2 flex-grow" data-lang-key="service_item_2_desc">ALL IN ONE SERVICE FOR YOUR TRADITIONAL THAI OR MODERN STYLE WEDDING</p>
+                                               <div class="mt-auto pt-4">
+                                                   <button type="button" class="open-quotation-modal inline-block px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark cursor-pointer" data-subject="WEDDING" data-lang-key="service_item_2_btn">QUOTATION</button>
+                                               </div>
+                                           </div>
+                                       </div>
+                                   </div>
+                               
+                                   <div class="service-card-wrapper flex flex-col text-center w-[300px] flex-shrink-0 px-2 transition-opacity duration-300">
+                                       <div class="border border-brand-dark rounded-lg h-full flex flex-col bg-white overflow-hidden relative">
+                                           <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/73264882_705523749858439_2376396359675674624_n.jpg" alt="Workshop" class="service-card-img w-full h-48 object-cover">
+                                           <div class="p-6 flex flex-col flex-grow bg-[url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.png')] bg-cover">
+                                               <h3 class="font-heading text-xl" data-lang-key="service_item_3_title">WORKSHOP</h3>
+                                               <p class="font-body text-sm mt-2 flex-grow" data-lang-key="service_item_3_desc">EXPERIENCE TRADITIONAL ACTIVITIES</p>
+                                               <div class="mt-auto pt-4 flex justify-center">
+                                                   <a href="https://www.airbnb.com/experiences/5858859" class="inline-block px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="service_item_3_btn">BOOK NOW</a>
+                                               </div>
+                                           </div>
+                                       </div>
+                                   </div>
+                               
+                                   <div class="service-card-wrapper flex flex-col text-center w-[300px] flex-shrink-0 px-2 transition-opacity duration-300">
+                                       <div class="border border-brand-dark rounded-lg h-full flex flex-col bg-white overflow-hidden relative">
+                                           <img src="https://oldchiangmai.com/wp-content/uploads/2023/02/Old-ChiangMai-Home-7.webp" alt="Venue Rental" class="service-card-img w-full h-48 object-cover">
+                                           <div class="p-6 flex flex-col flex-grow bg-[url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.png')] bg-cover">
+                                               <h3 class="font-heading text-xl" data-lang-key="service_item_4_title">VENUE RENTAL</h3>
+                                               <p class="font-body text-sm mt-2 flex-grow" data-lang-key="service_item_4_desc">VERSATILE VENUE AND SERVICES</p>
+                                               <div class="mt-auto pt-4">
+                                                   <button type="button" class="open-quotation-modal inline-block px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark cursor-pointer" data-subject="VENUE RENTAL" data-lang-key="service_item_4_btn">QUOTATION</button>
+                                               </div>
+                                           </div>
+                                       </div>
+                                   </div>
+                               
+                                   <div class="service-card-wrapper flex flex-col text-center w-[300px] flex-shrink-0 px-2 transition-opacity duration-300">
+                                       <div class="border border-brand-dark rounded-lg h-full flex flex-col bg-white overflow-hidden relative">
+                                           <img src="https://oldchiangmai.com/wp-content/uploads/2023/02/Old-ChiangMai-Home-9.webp" alt="Gathering" class="service-card-img w-full h-48 object-cover">
+                                           <div class="p-6 flex flex-col flex-grow bg-[url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.png')] bg-cover">
+                                               <h3 class="font-heading text-xl" data-lang-key="service_item_5_title">GATHERING</h3>
+                                               <p class="font-body text-sm mt-2 flex-grow" data-lang-key="service_item_5_desc">Add flavor to your special occasion</p>
+                                               <div class="mt-auto pt-4">
+                                                     <button type="button" class="open-quotation-modal inline-block px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark cursor-pointer" data-subject="GATHERING" data-lang-key="service_item_5_btn">QUOTATION</button>
+                                                </div>
+                                           </div>
+                                        </div>
+                                   </div>
+                               
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+<div id="quotation-modal" class="fixed top-0 left-0 w-full h-full pointer-events-none hidden z-[9999]">
+    
+    <div id="quotation-card-container" class="absolute bg-white border-2 border-black rounded-lg shadow-2xl overflow-hidden pointer-events-auto opacity-0 origin-center"
+         style="background-image: url('webp/background%20web/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.webp') !important; background-size: cover; background-position: center;">
+        
+        <div class="relative">
+            <img id="modal-header-image" src="" alt="Service Image" class="w-full h-48 object-cover">
+            <button id="close-quotation-modal" class="absolute top-2 right-2 bg-white/80 rounded-full w-8 h-8 flex items-center justify-center text-black hover:text-red-600 hover:bg-white transition-colors font-bold text-xl shadow-md z-10">
+                &times;
+            </button>
+        </div>
+
+        <div id="modal-form-content" class="p-6 h-full flex flex-col relative">
+            <h3 class="font-heading text-xl tracking-wider text-black font-bold mb-4 border-b-2 border-black/10 pb-2" data-lang-key="modal_title">REQUEST QUOTATION</h3>
+            
+            <form id="quotation-form" class="space-y-3 flex-grow overflow-y-auto pr-1 custom-scrollbar pb-10">
+                
+                <div>
+                    <label class="block font-bold text-xs mb-1 text-black uppercase" data-lang-key="modal_to">To (Recipient)</label>
+                    <input type="email" id="modal-recipient" value="sales@oldchiangmai.com"
+                           class="w-full border-b-2 border-black bg-transparent p-1 text-black font-bold text-lg focus:outline-none cursor-not-allowed" readonly>
+                </div>
+
+                <div>
+                    <label class="block font-bold text-xs mb-1 text-black uppercase" data-lang-key="modal_subject">Interested In</label>
+                    <input type="text" id="modal-subject" class="w-full border-b-2 border-black bg-transparent p-1 text-black font-bold text-lg focus:outline-none" readonly>
+                </div>
+
+                <div>
+                    <label class="block font-bold text-xs mb-1 text-black uppercase" data-lang-key="modal_name">Your Name</label>
+                    <input type="text" id="modal-name" class="w-full border-2 border-black p-2 bg-transparent text-black placeholder-gray-700 rounded-lg focus:outline-none focus:bg-white/40 transition-colors" required placeholder="Enter your name" data-lang-placeholder="modal_ph_name">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-xs mb-1 text-black uppercase" data-lang-key="modal_details">Details</label>
+                    <textarea id="modal-message" class="w-full border-2 border-black p-2 h-24 bg-transparent text-black placeholder-gray-700 rounded-lg focus:outline-none focus:bg-white/40 transition-colors resize-none" required placeholder="Date, Pax, Requirements..." data-lang-placeholder="modal_ph_details"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-black text-white py-3 font-heading text-lg hover:bg-gray-800 transition-transform active:scale-95 duration-200 border-2 border-transparent rounded-lg shadow-lg uppercase tracking-widest mt-auto" data-lang-key="modal_btn_send">
+                    Send Request
+                </button>
+            </form>
+
+            <div id="scroll-indicator" class="absolute bottom-4 left-1/2 transform -translate-x-1/2 pointer-events-none transition-opacity duration-300 opacity-0 z-20">
+                <div class="flex flex-col items-center animate-bounce">
+                    <span class="text-[10px] uppercase font-bold text-black/50 mb-[-5px]" data-lang-key="modal_scroll">Scroll</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <section id="festivals" class="grid grid-cols-1 lg:grid-cols-5 lg:divide-x-2 divide-brand-dark border-b-2 border-brand-dark">
+    <div class="lg:col-span-3 flex flex-col">
+        <div class="grid grid-cols-5">
+            <div class="col-span-2 sm:col-span-1 border-r-2 border-brand-dark">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/CMSJ-2029-copy-e1741798057689.png" alt="Festival Portrait 1" class="w-full h-full object-cover">
+            </div>
+            <div class="col-span-3 sm:col-span-4">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-1-2-e1741798158113.png" alt="Festival Landscape 1" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <div class="p-4 border-t-2 border-brand-dark text-center ">
+            <p class="font-body text-brand-dark font-bold uppercase tracking-wider text-xs lg:text-xl px-2" data-lang-key="festival_caption_1">CHIANG MAI STREET JAZZ FESTIVAL, AROUND EARLY DECEMBER ANNUALLY</p>
+        </div>
+        <div class="grid grid-cols-5 border-t-2 border-brand-dark">
+            <div class="col-span-3 sm:col-span-4 border-r-2 border-brand-dark">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-9-e1741798172596.png" alt="Festival Landscape 2" class="w-full h-full object-cover">
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-2-2-e1741798143495.png" alt="Festival Portrait 2" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <div class="p-4 border-t-2 border-brand-dark text-center">
+            <p class="font-body text-brand-dark font-bold uppercase tracking-wider text-xs lg:text-xl px-2" data-lang-key="festival_caption_2">CHIANG MAI FOOD FESTIVAL, AROUND EARLY JANUARY ANNUALLY</p>
+        </div>
+        <div class="grid grid-cols-5 border-t-2 border-brand-dark">
+            <div class="col-span-2 sm:col-span-1 border-r-2 border-brand-dark">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-4-1-e1741798084822.png" alt="Festival Portrait 3" class="w-full h-full object-cover">
+            </div>
+            <div class="col-span-3 sm:col-span-4">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-3-2-e1741798130845.png" alt="Festival Landscape 3" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <div class="p-4 border-t-2 border-brand-dark text-center">
+            <p class="font-body text-brand-dark font-bold uppercase tracking-wider text-xs lg:text-xl px-2" data-lang-key="festival_caption_3">THE SENIOR MARKET FESTIVAL, AROUND EARLY SEPTEMBER ANNUALLY</p>
+        </div>
+    </div>
+
+    <div class="lg:col-span-2 p-8 md:p-12 flex flex-col justify-center border-b-2 border-brand-dark order-first lg:order-last lg:border-b-0">
+    <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl text-brand-dark" data-lang-key="festival_title">ANNUAL SIGNATURE FESTIVALS</h2>
+        <p class="font-body my-6 text-brand-dark" data-lang-key="festival_desc">
+            Each year, our signature events, the Chiang Mai Street Jazz Festival and Chiang Mai Food Festival, support the local community by boosting the economy and promoting cultural engagement. These festivals not only celebrate Chiang Mai's vibrant culture but also contribute to its economic vitality, providing a platform for local artisans, musicians, and chefs to showcase their talents. Join us in fostering community spirit and economic growth through these beloved local traditions.
+        </p>
+        <div class="mt-4">
+            <a href="Festival.html" class="inline-block mt-auto px-4 sm:px-6 py-2 rounded-full border-2 font-bold tracking-wider uppercase transition-colors duration-300 bg-[#D1A55F] text-black border-brand-dark hover:text-[#D1A55F] hover:bg-brand-dark" data-lang-key="festival_btn">FESTIVAL</a>
+        </div>
+    </div>
+</section>
+                
+               <section id="partners">
+    <div class="p-8 md:p-6 text-left">
+        <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl text-brand-dark" data-lang-key="partner_title">OUR PARTNER</h2>
+    </div>
+    <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-8 p-6 border-t-2 border-black">
+        <a class="relative h-10  sm:h-36 w-auto" href="#">
+        <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-5-1.png" alt="Amazing Thailand" class="w-full h-full object-contain transition duration-300 md:grayscale hover:grayscale-0">
+        </a>
+    </div>
+</section>
+            </main>
+        </div>
+
+        <div id="about-content-wrapper" class="hidden">
+            <main class="mt-0 border-t-2 border-black">
+                <section id="about-hero" class="grid grid-cols-1 lg:grid-cols-2 border-b-2 border-brand-dark">
+                    <div class="p-8 md:p-12 flex flex-col justify-center items-center text-center">
+                        <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl text-brand-dark" data-lang-key="about_title">ABOUT US</h1>
+                        <p class="font-body mt-4 max-w-xl" data-lang-key="about_subtitle">
+                            Preserving the rich cultural heritage of Northern Thailand since 1971.
+                        </p>
+                    </div>
+                    <div class="hidden lg:block">
+                         <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/Untitled-26-February-BE-2568-14.47-19-e1741797308966.png" alt="Old Chiangmai Cultural Center building" class="w-full h-full object-cover">
+                    </div>
+                </section>
+    
+                <section id="history" class="grid grid-cols-1 lg:grid-cols-5 divide-y-2 lg:divide-y-0 lg:divide-x-2 divide-brand-dark border-b-2 border-brand-dark">
+                    <div class="lg:col-span-3 p-8 md:p-12 flex flex-col justifycenter">
+                        <h2 class="font-heading text-3xl md:text-4xl text-brand-dark" data-lang-key="history_title">Our History</h2>
+                        <p class="font-body mt-4" data-lang-key="history_p1">
+                            Old Chiangmai Cultural Center has a rich history that dates back to 1971. The founder, Khun Oon Chutima, had a passion for preserving the traditional Lanna culture of the northern region of Thailand. He wanted to share the beauty and richness of the Lanna culture with both locals and visitors alike.
+                        </p>
+                        <p class="font-body mt-4" data-lang-key="history_p2">
+                            With its commitment to preserving the region's cultural heritage, the center has become a must-visit destination for anyone looking to experience the true essence of Northern Thailand.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-2 order-first lg:order-last">
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2023/02/Old-ChiangMai-About-Us-5-e1741354655695.webp" alt="Founder Khun Oon Chutima" class="w-full h-full object-cover min-h-[350px]">
+                    </div>
+                </section>
+                
+                <section id="mission" class="grid grid-cols-1 lg:grid-cols-5 divide-y-2 lg:divide-y-0 lg:divide-x-2 divide-brand-dark border-b-2 border-brand-dark">
+                     <div class="lg:col-span-2">
+                        <img src="https://oldchiangmai.com/wp-content/uploads/2025/03/INNOVATIVE-CULTURAL-COMMUNITY-4-e1741884427344.png" alt="Lanna performers on stage" class="w-full h-full object-cover min-h-[350px]">
+                    </div>
+                    <div class="lg:col-span-3 p-8 md:p-12 flex flex-col justify-center">
+                        <h2 class="font-heading text-3xl md:text-4xl text-brand-dark" data-lang-key="mission_title">Our Mission</h2>
+                        <p class="font-body mt-4" data-lang-key="mission_p1">
+                            Through our performances, events, and cultural programs, we aim to inspire and educate visitors from around the world, while also providing a platform for local artists and performers to showcase their talents.
+                        </p>
+                         <p class="font-body mt-4" data-lang-key="mission_p2">
+                            Innovation: We embrace innovation and creativity in all aspects of our work, and strive to constantly improve and evolve our offerings to meet the changing needs and expectations of our visitors. By upholding these values, we aim to provide a truly unique and memorable cultural experience for all who visit Old Chiangmai Cultural Center.
+                        </p>
+                    </div>
+                </section>
+            </main>
+        </div>
+        
+  <footer id="footer" class="border-t-2 border-brand-dark">
+    
+    <div class="hidden lg:block h-full">
+        <div class="grid grid-cols-3 h-full">
+            
+            <div class="order-1 px-6 py-10 border-r-2 border-black border-b-0 h-full flex flex-col justify-center">
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-heading text-lg text-brand-dark" data-lang-key="footer_about_us">ABOUT US</h3>
+                        <nav class="mt-2 flex flex-col space-y-2">
+                            <a href="Khantoke Dinner.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_khantoke">KHANTOKE DINNER</a>
+                            <a href="lanna-dance.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_dance_OUR">Lanna Dance</a>
+                            <a href="Gallery.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_gallery_OUR">Gallery</a>
+                            <a href="eco-practice.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_eco_OUR">Eco Practice</a>
+                            <a href="Contact Us.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_contact_OUR">Contact Us</a>
+                        </nav>
+                    </div>
+                    <div>
+                        <h3 class="font-heading text-lg text-brand-dark" data-lang-key="footer_services">SERVICES</h3>
+                        <nav class="mt-2 flex flex-col space-y-2">
+                            <a href="service.html?service=khantoke" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_khantoke">KHANTOKE DINNER</a>
+                            <a href="workshop-Reservation.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_workshop_OUR">CULTURAL WORKSHOP</a>
+                            <a href="service.html?service=event" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_event">EVENTS & FESTIVAL</a>
+                            <a href="service.html?service=venue" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_rental">VENUE RENTAL</a>
+                            <a href="service.html?service=catering" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_catering">CATERING</a>
+                            <a href="service.html?service=euang" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_euang">EUANG KAM SAI</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-2 bg-cover bg-center bg-no-repeat footer-image-panel h-full" style="background-image: url('webp/footer.web/footer1.webp'); min-height: 360px;">
+            </div>
+
+            <div class="order-3 flex items-center justify-center bg-cover bg-no-repeat bg-center border-l-2 border-black footer-image-panel h-full" style="background-image: url('webp/footer.web/footer2.webp'); min-height: 360px;">
+            </div>
+            
+        </div>
+        
+        <div class="grid grid-cols-3 border-t-2 border-brand-dark">
+             <div class="p-4 flex justify-center items-center gap-4 border-r-2 border-black">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-18.png" alt="Map Icon" class="h-7 w-auto flex-shrink-0">
+                <p class="font-body text-sm" data-lang-key="Address">185 Wua Lai Rd Soi 3, Tambon Hai Ya, Mueang Chiang Mai District, Chiang Mai 50100</p>
+            </div>
+            <div class="p-4 flex justify-center items-center gap-4">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-19.png" alt="Phone Icon" class="h-6 w-auto flex-shrink-0">
+                <p class="font-body text-sm">0951450296</p>
+            </div>
+            <div class="p-4 flex justify-center items-center gap-6 border-l-2 border-black">
+                <a href="https://www.google.com/maps/place/%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/@18.7721947,98.9775327,17z/data=!4m10!1m2!2m1!1z4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5Mw!3m6!1s0x30da30707126c48d:0xd1745bfec3160e06!8m2!3d18.7721947!4d98.9801076!15sCoUB4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5M5IBC2V2ZW50X3ZlbnVl4AEA!16s%2Fg%2F11b6nmt8wj?entry=ttu&g_ep=EgoyMDI1MDgyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-18.png" alt="Map Icon" class="h-7 w-auto">
+                </a>
+                <a href="tel:0951450296" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-19.png" alt="Phone Icon" class="h-6 w-auto">
+                </a>
+                <a href="https://www.facebook.com/OldChiangmaiCulturalCenter/?locale=th_TH" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-20.png" alt="Facebook Icon" class="h-6 w-auto">
+                </a>
+                <a href="https://www.instagram.com/explore/locations/419501823/suny-wathnthrrm-cheiynghim/" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-21.png" alt="Instagram Icon" class="h-6 w-auto">
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="hidden md:block lg:hidden h-full">
+        <div class="grid grid-cols-3 h-full">
+            
+            <div class="order-1 px-6 py-10 border-r-2 border-black border-b-0 h-full">
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-heading text-lg text-brand-dark" data-lang-key="footer_about_us">ABOUT US</h3>
+                        <nav class="mt-2 flex flex-col space-y-2">
+                            <a href="Khantoke Dinner.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_khantoke">KHANTOKE DINNER</a>
+                            <a href="lanna-dance.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_dance_OUR">Lanna Dance</a>
+                            <a href="Gallery.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_gallery_OUR">Gallery</a>
+                            <a href="eco-practice.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_eco_OUR">Eco Practice</a>
+                            <a href="Contact Us.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_contact_OUR">Contact Us</a>
+                        </nav>
+                    </div>
+                    <div>
+                        <h3 class="font-heading text-lg text-brand-dark" data-lang-key="footer_services">SERVICES</h3>
+                        <nav class="mt-2 flex flex-col space-y-2">
+                            <a href="service.html?service=khantoke" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_khantoke">KHANTOKE DINNER</a>
+                            <a href="workshop-Reservation.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_workshop_OUR">CULTURAL WORKSHOP</a>
+                            <a href="service.html?service=event" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_event">EVENTS & FESTIVAL</a>
+                            <a href="service.html?service=venue" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_rental">VENUE RENTAL</a>
+                            <a href="service.html?service=catering" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_catering">CATERING</a>
+                            <a href="service.html?service=euang" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_euang">EUANG KAM SAI</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-2 bg-cover bg-center bg-no-repeat footer-image-panel h-full min-h-[300px]" style="background-image: url('webp/footer.web/footer1.webp');">
+            </div>
+
+            <div class="order-3 flex items-center justify-center bg-cover bg-no-repeat bg-center border-l-2 border-black footer-image-panel h-full" style="background-image: url('webp/footer.web/footer2.webp');">
+            </div>
+            
+        </div>
+        
+        <div class="grid grid-cols-3 border-t-2 border-brand-dark">
+             <div class="p-4 flex justify-center items-center gap-4 border-r-2 border-black">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-18.png" alt="Map Icon" class="h-7 w-auto flex-shrink-0">
+                <p class="font-body text-sm" data-lang-key="Address">185 Wua Lai Rd Soi 3, Tambon Hai Ya, Mueang Chiang Mai District, Chiang Mai 50100</p>
+            </div>
+            <div class="p-4 flex justify-center items-center gap-4">
+                <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-19.png" alt="Phone Icon" class="h-6 w-auto flex-shrink-0">
+                <p class="font-body text-sm">0951450296</p>
+            </div>
+            <div class="p-4 flex justify-center items-center gap-6 border-l-2 border-black">
+                <a href="https://www.google.com/maps/place/%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/@18.7721947,98.9775327,17z/data=!4m10!1m2!2m1!1z4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5Mw!3m6!1s0x30da30707126c48d:0xd1745bfec3160e06!8m2!3d18.7721947!4d98.9801076!15sCoUB4Lio4Li54LiZ4Lii4LmM4Lin4Lix4LiS4LiZ4LiY4Lij4Lij4Lih4LmA4LiK4Li14Lii4LiH4LmD4Lir4Lih4LmIIEN1bHR1cmFsIENlbnRlciDigKIgOTc3IHBvc3RzIE9wZW4gdW50aWwgMTA6MDDigK9QTSArNjYgNTMgMjAyIDk5M5IBC2V2ZW50X3ZlbnVl4AEA!16s%2Fg%2F11b6nmt8wj?entry=ttu&g_ep=EgoyMDI1MDgyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-18.png" alt="Map Icon" class="h-7 w-auto">
+                </a>
+                <a href="tel:0951450296" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-19.png" alt="Phone Icon" class="h-6 w-auto">
+                </a>
+                <a href="https://www.facebook.com/OldChiangmaiCulturalCenter/?locale=th_TH" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-20.png" alt="Facebook Icon" class="h-6 w-auto">
+                </a>
+                <a href="https://www.instagram.com/explore/locations/419501823/suny-wathnthrrm-cheiynghim/" target="_blank" rel="noopener noreferrer" class="hover:opacity-70">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-21.png" alt="Instagram Icon" class="h-6 w-auto">
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="block md:hidden">
+        <div class="grid grid-cols-1">
+           <div class="order-1 px-6 py-10 border-b-2 border-black">
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-heading text-lg text-brand-dark" data-lang-key="footer_about_us">ABOUT US</h3>
+                         <nav class="mt-2 flex flex-col space-y-2">
+                            <a href="Khantoke Dinner.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_khantoke">KHANTOKE DINNER</a>
+                            <a href="lanna-dance.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_dance_OUR">Lanna Dance</a>
+                            <a href="Gallery.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_gallery_OUR">Gallery</a>
+                            <a href="eco-practice.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_eco_OUR">Eco Practice</a>
+                            <a href="Contact Us.html" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_about_us_contact_OUR">Contact Us</a>
+                       </nav>
+                    </div>
+                    <div>
+                        <h3 class="font-heading text-lg text-brand-dark" data-lang-key="footer_services">SERVICES</h3>
+                       <nav class="mt-2 flex flex-col space-y-2">
+                           <a href="service.html?service=khantoke" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_khantoke">KHANTOKE DINNER</a>
+                            <a href="workshop-Reservation.html"class="font-body text-sm hover:text-brand-red" data-lang-key="nav_experience_workshop_OUR">CULTURAL WORKSHOP</a>
+                            <a href="service.html?service=event" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_event">EVENTS & FESTIVAL</a>
+                            <a href="service.html?service=venue" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_rental">VENUE RENTAL</a>
+                            <a href="service.html?service=catering" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_catering">CATERING</a>
+                            <a href="service.html?service=euang" class="font-body text-sm hover:text-brand-red" data-lang-key="nav_service_euang">EUANG KAM SAI</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-2 bg-cover bg-center bg-no-repeat footer-image-panel h-64 border-b-2 border-black" style="background-image: url('webp/footer.web/footer1.webp');">
+            </div>
+            
+             <div class="order-3">
+                 <div class="p-4 flex justify-center items-center gap-4 border-b-2 border-black">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-18.png" alt="Map Icon" class="h-7 w-auto flex-shrink-0">
+                    <p class="font-body text-sm" data-lang-key="Address">185 Wua Lai Rd Soi 3, Tambon Hai Ya, Mueang Chiang Mai District, Chiang Mai 50100</p>
+                </div>
+                <div class="p-4 flex justify-center items-center gap-4">
+                    <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-19.png" alt="Phone Icon" class="h-6 w-auto flex-shrink-0">
+                    <p class="font-body text-sm">0951450296</p>
+                </div>
+             </div>
+        </div>
+    </div>
+
+
+    <div class="border-y-2 border-brand-dark py-4 text-center">
+        <p class="font-body text-xs text-brand-dark" data-lang-key="footer_copyright">© All Right Reserved Old Chiangmai Cultural Center 2025</p>
+    </div>
+
+    <div class="py-4">
+        <nav class="flex justify-center items-center flex-wrap gap-x-6 gap-y-2 px-4 text-center">
+            <a href="#" class="font-body text-xs hover:text-brand-red" data-lang-key="footer_disclaimer">DISCLAIMER</a>
+            <a href="#" class="font-body text-xs hover:text-brand-red" data-lang-key="footer_imprint">IMPRINT</a>
+            <a href="#" class="font-body text-xs hover:text-brand-red" data-lang-key="footer_cookie">COOKIE POLICY</a>
+            <a href="#" class="font-body text-xs hover:text-brand-red" data-lang-key="footer_privacy">PRIVACY STATEMENT</a>
+            <a href="#" class="font-body text-xs hover:text-brand-red" data-lang-key="footer_terms">TERMS AND CONDITIONS</a>
+        </nav>
+    </div>
+
+</footer>
+  <div id="fab-container" class="lg:hidden fixed bottom-6 right-8 sm:right-11 z-50 block">
+    <div id="fab-menu-container" class="relative flex justify-end items-end h-full w-full">
+        
+        <div id="fab-items-container" data-fab-level="1" class="absolute bottom-20 right-1 space-y-3 z-30 opacity-0 pointer-events-none transition-opacity duration-300">
+            <div id="fab-reservation-trigger" class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="fab_reservation">Reservation</span>
+                 <a class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Reservation">
+                   <img src="webp/icon/calendar.webp" alt="Cultural Workshop Icon" class="w-10 h-10 object-contain">
+                </a>
+            </div>
+           <div id="fab-venue-trigger" class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                 <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="fab_venue">Venue</span>
+                    <a class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Venue">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                 </a>
+            </div>
+           <div id="fab-service-trigger" class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_service">Service</span>
+                <a class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Service">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993l1.263 12c.07.658-.463 1.243-1.119 1.243H4.519c-.656 0-1.189-.585-1.119-1.243l1.263-12a1.125 1.125 0 0 1 1.12-1.007h8.652c.504 0 .957.333 1.084.814l.243.918a1.125 1.125 0 0 0 1.084.814h.388a1.125 1.125 0 0 1 1.12 1.007Z" /></svg>
+                </a>
+            </div>
+           <div id="fab-experience-trigger" class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_experience">Experience</span>
+                <a class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Experience">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor"><polygon points="12 2 15 8.5 22 9.3 17 14 18.2 21 12 17.8 5.8 21 7 14 2 9.3 9 8.5 12 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </a>
+            </div>
+            <div id="fab-about-us-trigger" class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_about">About Us</span>
+                <a class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="About Us">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/><line x1="12" y1="8" x2="12" y2="8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="12" x2="12" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </a>
+            </div>
+             <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_home">Home</span>
+                <a href="index.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Home">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-black"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
+                </a>
+            </div>
+        </div>
+
+        <div id="fab-about-us-submenu-container" data-fab-level="3" class="absolute bottom-20 right-1 space-y-3 z-30 opacity-0 pointer-events-none transition-opacity duration-300">
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_contact">Contact Us</span>
+                <a href="contact-us.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Contact Us"><svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" /></svg></a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_eco">Eco Practice</span>
+                <a href="eco-practice.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Eco Practice"><svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg></a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_gallery">Gallery</span>
+                <a href="Gallery.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Gallery"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm16.5-19.5h-16.5A2.25 2.25 0 000 4.5v15A2.25 2.25 0 002.25 21.75h16.5A2.25 2.25 0 0021 19.5v-15a2.25 2.25 0 00-2.25-2.25z" /></svg></a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_about">About Us</span>
+                <a href="About Us.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="About Us"><svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-currentColor"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/><line x1="12" y1="8" x2="12" y2="8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="12" x2="12" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+            </div>
+        </div>
+
+        <div id="fab-experience-submenu-container" data-fab-level="4" class="absolute bottom-20 right-1 space-y-3 z-30 opacity-0 pointer-events-none transition-opacity duration-300">
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="nav_experience_festivals">Festivals</span>
+                <a href="Festival.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Festivals">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                </a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="nav_experience_workshop">Cultural Workshop</span>
+                <a href="workshop-Reservation.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Cultural Workshop">
+                   <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993l1.263 12c.07.658-.463 1.243-1.119 1.243H4.519c-.656 0-1.189-.585-1.119-1.243l1.263-12a1.125 1.125 0 0 1 1.12-1.007h8.652c.504 0 .957.333 1.084.814l.243.918a1.125 1.125 0 0 0 1.084.814h.388a1.125 1.125 0 0 1 1.12 1.007Z" /></svg>
+                </a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="nav_experience_dance">Lanna Dance</span>
+                <a href="lanna-dance.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Lanna Dance">
+                    <img src="webp/icon/UI_OCCC_NEW_Site__4_-removebg-preview.webp" alt="Cultural Workshop Icon" class="w-11 h-11 object-contain">
+                </a>
+                </a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="nav_experience_khantoke_ex">Khantoke Dinner</span>
+                <a href="Khantoke Dinner.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Khantoke Dinner">
+                    <img src="webp/icon/book.webp" alt="Cultural Workshop Icon" class="w-7 h-7 object-contain">
+                </a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg"data-lang-key="fab_experience">Experience</span>
+                <a href="Experience.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Experience">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor"><polygon points="12 2 15 8.5 22 9.3 17 14 18.2 21 12 17.8 5.8 21 7 14 2 9.3 9 8.5 12 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <div id="fab-reservation-submenu-container" data-fab-level="5" class="absolute bottom-20 right-1 space-y-3 z-30 opacity-0 pointer-events-none transition-opacity duration-300">
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="fab_workshop_reservation">Workshop Reservation</span>
+                <a href="workshop-Reservation.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Cultural Workshop">
+                    <img src="webp/icon/study.webp" alt="Cultural Workshop Icon" class="w-8 h-8 object-contain">
+                </a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="fab_khantoke_reservation">Khantoke Dinner</span>
+                <a href="Khantoke-reservation.html" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Khantoke Dinner">
+                   <img src="https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-22.png" alt="Cultural Workshop Icon" class="w-8 h-8 object-contain">
+                </a>
+            </div>
+            <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+                <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_reservation_dance_workshop">Dance Class Workshop</span>
+                <a href="https://www.airbnb.com/experiences/5975715?location=Chiang+Mai%2C+Thailand&currentTab=experience_tab&federatedSearchId=ef2c4b08-8057-44d4-9000-cd166f480102&sectionId=3f25238a-caea-4e74-85a7-af7f4454cdc9&s=67&unique_share_id=ce8fb76b-28a2-4192-b941-7619155f4268" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Dance Class Workshop">
+                    <img src="webp/icon/study.webp" alt="Dance Class Icon" class="w-8 h-8 object-contain"> </a>
+            </div>
+        </div>
+        
+        <div id="fab-service-submenu-container" data-fab-level="6" class="absolute bottom-20 right-1 space-y-3 z-30 opacity-0 pointer-events-none transition-opacity duration-300">
+    
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_service_catering">CATERING</span>
+        <a href="service.html?service=catering" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Catering">
+            <img src="webp/icon/food-service.webp" alt="Catering Icon" class="w-8 h-8 object-contain">
+        </a>
+    </div>
+    
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_service_event_single">EVENT</span>
+        <a href="service.html?service=event" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Event">
+            <img src="webp/icon/calendar-silhouette.webp" alt="Event Icon" class="w-8 h-8 object-contain">
+        </a>
+    </div>
+    
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_service_venue_rental">VENUE RENTAL</span>
+        <a href="service.html?service=venue" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Venue Rental">
+            <img src="webp/icon/location.webp" alt="Venue Rental Icon" class="w-8 h-8 object-contain">
+        </a>
+    </div>
+    
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_service_workshop_simple">WORKSHOP</span>
+        <a href="service.html?service=workshop" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Workshop">
+            <img src="webp/icon/study.webp" alt="Workshop Icon" class="w-8 h-8 object-contain">
+        </a>
+    </div>
+    
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_service_euang_kam_sai">EUANG KAM SAI</span>
+        <a href="service.html?service=euang" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Euang Kam Sai">
+            <img src="webp/icon/food-service.webp" alt="Euang Kam Sai Icon" class="w-8 h-8 object-contain">
+        </a>
+    </div>
+    
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_service_varun_market">VARUN MARKET</span>
+        <a href="service.html?service=varun" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Varun Market">
+            <img src="webp/icon/market.webp" alt="Varun Market Icon" class="w-8 h-8 object-contain">
+        </a>
+    </div>
+    
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_service_khantoke_dinner">KHANTOKE DINNER</span>
+        <a href="service.html?service=khantoke" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Khantoke Dinner">
+            <img src="webp/icon/book.webp" alt="Khantoke Dinner Icon" class="w-8 h-8 object-contain">
+        </a>
+    </div>
+</div>
+        
+        <div id="fab-venue-submenu-container" data-fab-level="7" class="absolute bottom-20 right-1 space-y-3 z-30 opacity-0 pointer-events-none transition-opacity duration-300">
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_venue_haiya">Haiya Garden</span>
+        <a href="venue.html?venue=haiya" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Haiya Garden"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+    </div>
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_venue_sawhong">Saw-Hong House</span>
+        <a href="venue.html?venue=sawhong" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Saw-Hong House"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+    </div>
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_venue_hawnak">Haw Nak</span>
+        <a href="venue.html?venue=hawnak" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Haw Nak"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+    </div>
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_venue_huenpae">Huen Pae</span>
+        <a href="venue.html?venue=huenpae" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Huen Pae"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+    </div>
+     <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_venue_hawmook">Haw Mook</span>
+        <a href="venue.html?venue=hawmook" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Haw Mook"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+    </div>
+     <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_venue_sala">Sala</span>
+        <a href="venue.html?venue=sala" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Sala"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+    </div>
+    <div class="fab-item-wrapper fab-item-hidden flex justify-end items-center gap-3 pointer-events-none">
+        <span class="fab-tooltip whitespace-nowrap bg-black text-white text-sm font-bold px-3 py-1.5 rounded-lg shadow-lg" data-lang-key="nav_venue_kuang">Kuang Hong Kham</span>
+        <a href="venue.html?venue=kuang" class="fab-menu-item relative w-14 h-14 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center" aria-label="Kuang Hong Kham"><svg class="w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10A6 6 0 0112 5a6 6 0 016 6c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+    </div>
+</div>
+        <button id="fab-btn" class="w-16 h-16 rounded-full bg-[#D1A55F] shadow-lg flex items-center justify-center transition-transform duration-300 active:scale-95 relative z-40" style="box-shadow: 0 4px 16px rgba(0,0,0,0.15);" aria-label="Add">
+            <span id="fab-icon" style="display:block; position:relative;"><svg id="fab-plus" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><line x1="12" y1="5" x2="12" y2="19" stroke="black" stroke-width="2" stroke-linecap="round"/><line x1="5" y1="12" x2="19" y2="12" stroke="black" stroke-width="2" stroke-linecap="round"/></svg></span>
+        </button>
+    </div>
+</div>
+
+    <audio id="menu-paper-sound" src="mixkit-paper-slide-1530.wav" preload="auto"></audio>
+    <audio id="dropdown-sound" src="mixkit-page-turn-single-1104.wav" preload="auto"></audio>
+    <script src="tailwind.config.js"></script>
+    <script src="js/index.js"></script>
+    <script src="translations.js"></script>
+</body>
+</html>

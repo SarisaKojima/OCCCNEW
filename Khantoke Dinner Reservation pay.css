@@ -1,0 +1,199 @@
+/* === Payment Page Specific Styles (ส่วนที่ถูกแก้ไข) === */
+
+.discount-section label {
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.booking-form-input {
+    border: 2px solid black;
+    background-color: transparent;
+    padding: 0.5rem 0.8rem; /* ลด padding เพื่อให้ช่องกรอกไม่กว้างเกินไปบนมือถือ */
+    border-radius: 999px;
+    font-size: 0.9rem; /* ลดขนาด font บนมือถือ */
+}
+
+/* คืนค่า padding/font-size เดิมสำหรับหน้าจอที่ใหญ่ขึ้น (sm: 640px ขึ้นไป) */
+@media (min-width: 640px) {
+    .booking-form-input {
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+    }
+}
+
+.payment-method-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 2rem 1rem;
+    border: 3px solid black; /* เปลี่ยนเป็นเส้นขอบสีดำเป็นค่าเริ่มต้น */
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: opacity 0.2s; /* เปลี่ยน transition เป็น opacity แทน */
+    background-color: transparent;
+}
+
+.payment-method-card:hover {
+    opacity: 0.7; /* ทำให้จางลงเล็กน้อยเมื่อเอาเมาส์ไปวาง */
+}
+
+
+
+.payment-icon {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+/* Simplified Summary Card on the right */
+.summary-total-card {
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid black;
+}
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+}
+.summary-row.total {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-top: 1rem;
+}
+
+/* Re-include checkbox styles for this page */
+.custom-checkbox {
+    display: block;
+    position: relative;
+    padding-left: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    user-select: none;
+}
+.custom-checkbox input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+.custom-checkbox .checkmark {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    height: 18px;
+    width: 18px;
+    background-color: transparent;
+    border: 2px solid black;
+    transition: background-color 0.2s;
+}
+.custom-checkbox input:checked ~ .checkmark {
+    background-color: black;
+}
+.custom-checkbox .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+.custom-checkbox input:checked ~ .checkmark:after {
+    display: block;
+}
+.custom-checkbox .checkmark:after {
+    left: 5px;
+    top: 1px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+}
+body {
+    font-family: 'Faculty Glyphic', sans-serif;
+}
+
+/* 2. สั่งให้ฟอร์มต่างๆ ใช้ฟอนต์เดียวกับเว็บ (สำคัญมาก) */
+input, select, button, textarea {
+    font-family: inherit; /* สั่งให้ใช้ฟอนต์จากแม่ (body) */
+}
+
+/* --- Base Styles --- */
+.font-heading {
+    font-family: 'Faculty Glyphic', sans-serif;
+}
+.font-body {
+    font-family: 'IBM Plex Sans Thai', sans-serif;
+}
+.font-thai {
+    font-family: 'IBM Plex Sans Thai', sans-serif;
+}
+/* ... โค้ดอื่นๆ ใน index.css ของคุณ ... */
+/* === Custom Style for Footer Image Panels === */
+
+.footer-image-panel {
+    height: 500px; /* <-- ปรับความสูงสำหรับ "มือถือ" ที่นี่ */
+}
+
+@media (min-width: 768px) {
+    .footer-image-panel {
+        height: 360px; /* <-- ปรับความสูงสำหรับ "PC" ที่นี่ */
+    }
+}
+/* ================================================
+   --- Mobile Menu Sub-item Fade-in Animation ---
+   ================================================ */
+
+/* 1. ซ่อนลิงก์ย่อยไว้ตอนแรก และกำหนด transition */
+#mobile-menu .submenu-content a {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out; /* ระยะเวลาที่ใช้ fade in */
+    /* กำหนด transition-delay เล็กน้อย เพื่อให้เริ่ม fade หลังจากกรอบเริ่มเปิด */
+    transition-delay: 0.1s;
+}
+
+/* 2. ทำให้ลิงก์ย่อยแสดงผล (fade in) เมื่อเมนูหลักถูกเปิด (.open) */
+#mobile-menu .submenu-content.open a {
+    opacity: 1;
+}
+
+/* 3. (สำคัญ) แก้ไข overflow ของ .submenu-content ตอนปิด ให้เป็น hidden
+      เพื่อให้แน่ใจว่า animation ของ max-height ทำงานราบรื่น */
+.submenu-content {
+    max-height: 0;
+    overflow-y: hidden; /* แก้จาก visible เป็น hidden */
+    transition: max-height 0.4s ease-in-out;
+}
+/* ไม่ต้องแก้ไข .submenu-content.open เพราะ overflow: visible ถูกต้องแล้ว */
+/* === START: โค้ดสำหรับเปลี่ยนสี Header ตอนเปิดเมนู === */
+header.header-menu-open {
+    background-image: none !important;
+    background-color:rgba(0, 0, 0, 0.151) !important; /* สีดำ (brand-dark) */
+    transition: background-color 0.3s ease;
+}
+/* === END: โค้ดสำหรับเปลี่ยนสี Header === */
+
+/* === START: โค้ดแสดง Scrollbar ในเมนูมือถือ === */
+
+/* --- สำหรับ Firefox --- */
+#mobile-menu nav {
+    scrollbar-width: thin;  /* ทำให้ scrollbar เล็ก */
+    scrollbar-color: #888 transparent; /* สีตัวเลื่อน / สีพื้นหลัง */
+}
+
+/* --- สำหรับ Chrome, Safari, Edge (WebKit) --- */
+#mobile-menu nav::-webkit-scrollbar {
+    display: block; /* บังคับให้แสดง scrollbar (จากที่เคยซ่อนไว้) */
+    width: 5px;     /* ความกว้างของ scrollbar */
+}
+
+#mobile-menu nav::-webkit-scrollbar-track {
+    background: transparent; /* ทำให้พื้นหลัง track โปร่งใส */
+}
+
+#mobile-menu nav::-webkit-scrollbar-thumb {
+    background-color: #888;    /* สีของตัวเลื่อน (สีเทา) */
+    border-radius: 10px;  /* ทำให้ขอบมน */
+}
+/* === END: โค้ดแสดง Scrollbar === */

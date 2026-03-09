@@ -1,0 +1,4 @@
+/* สำหรับภาษาไทย */
+html[lang="th"] [data-lang-key^="rise_p"] {
+    text-indent: 2em;
+}

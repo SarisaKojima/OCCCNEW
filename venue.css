@@ -1,0 +1,375 @@
+/* This is the CSS that was in style.css */
+        /* --- Base Body and Font Styles --- */
+        body {
+            background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-11-e1750727638742.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            background-attachment: fixed;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 300;
+        }
+        .font-heading {
+            font-family: 'Faculty Glyphic', sans-serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        .font-body {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 300;
+           
+        }
+        .font-thai {
+            font-family: 'IBM Plex Sans Thai', sans-serif;
+        }
+        .lang-btn-active {
+            background-color: #1e1e1e !important;
+            color: #f6f6f6 !important;
+        }
+        /* --- Accordion Animation Styles (Mobile Menu) --- */
+        .submenu-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-in-out;
+        }
+        .submenu-content.open {
+            max-height: 500px; /* Adjust if submenu content is taller */
+        }
+        /* --- Dropdown Animation Styles (Desktop Menu) --- */
+        /* [FIX] Removed fixed positioning overrides from CSS, managed in JS now */
+        .dropdown-menu {
+            opacity: 0;
+            transform: translateY(-10px);
+            pointer-events: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            z-index: 10;
+        }
+        .dropdown-menu.open {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+        :host,
+        html {
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+            scrollbar-width: none; /* For Firefox */
+            -ms-overflow-style: none; /* For Internet Explorer and Edge */
+        }
+        /* Chrome Scrollbar Style */
+        ::-webkit-scrollbar {
+            display: none; /* For Chrome, Safari, and Opera */
+        }
+        /* --- Active Menu and Shake Animation --- */
+        .menu-active {
+            background-color: #1e1e1e !important;
+            color: #e0c5a9 !important;
+        }
+        @keyframes shake {
+          10%, 90% { transform: translate3d(-1px, 0, 0); }
+          20%, 80% { transform: translate3d(2px, 0, 0); }
+          30%, 50%, 70% { transform: translate3d(-3px, 0, 0); }
+          40%, 60% { transform: translate3d(3px, 0, 0); }
+        }
+        .shake-it {
+          animation: shake 0.6s cubic-bezier(.36,.07,.19,.97) both;
+        }
+        
+        /* Tablet (iPad) only: Make home-ipad hero text and buttons larger for clarity */
+        @media (min-width: 640px) and (max-width: 1023px) {
+          #home-ipad h1.font-heading,
+          #home-ipad h3.font-heading {
+            font-size: 3rem !important;
+            line-height: 1.2 !important;
+          }
+        
+          #home-ipad [data-lang-key^="hero_btn"] {
+            font-size: 1.25rem !important;
+            padding: 1rem 2.5rem !important;
+            border-radius: 9999px !important;
+          }
+        }
+        /* Tablet (iPad) only: Make home-mobile hero text larger and left-aligned */
+        @media (min-width: 640px) and (max-width: 1023px) {
+          #home-mobile .font-heading {
+            font-size: 2.5rem !important;
+            text-align: left !important;
+            line-height: 1.2 !important;
+          }
+          #home-mobile h1.font-heading,
+          #home-mobile h3.font-heading {
+            font-size: 2.5rem !important;
+            text-align: left !important;
+            line-height: 1.2 !important;
+          }
+
+          /* Make hero buttons larger on iPad/tablet only */
+          #home-mobile [data-lang-key="hero_btn_1"],
+          #home-mobile [data-lang-key="hero_btn_2"],
+          #home-mobile [data-lang-key="hero_btn_3"],
+          #home-desktop [data-lang-key="hero_btn_1"],
+          #home-desktop [data-lang-key="hero_btn_2"],
+          #home-desktop [data-lang-key="hero_btn_3"] {
+            font-size: 1.25rem !important;      /* 20px */
+            padding: 1rem 2.5rem !important;    /* 16px 40px */
+            border-radius: 9999px !important;   /* fully rounded */
+          }
+        }
+        @media (max-width: 767px) {
+            .footer-social-mobile-hide {
+                display: none !important;
+            }
+        }
+       /* --- Service Section Styles --- */
+          .service-content { display: none; opacity: 0; transition: opacity 0.4s ease-in-out; }
+        .service-content.active { display: block; }
+        .service-content.visible { opacity: 1; }
+        
+        /* --- Mobile Custom Dropdown Styles --- */
+        /* NOTE: custom-service-dropdown button is handled by Tailwind in HTML */
+        #custom-service-dropdown button { 
+             /* Background is set by Tailwind in HTML, but customizing it here for consistency */
+             background-color: rgba(224, 197, 169, 0.8); 
+             border: 2px solid black; 
+        }
+        #custom-service-dropdown .custom-dropdown-menu { 
+             background-color: rgba(224, 197, 169, 1); 
+             border: 2px solid black; 
+             /* [FIX] Ensured it has z-index to be above content but below header */
+             z-index: 10; 
+        }
+        #custom-service-dropdown .custom-dropdown-menu a:hover { 
+            background-color: rgba(0, 0, 0, 0.1); 
+        }
+        
+        /* Base animation for the custom dropdown menu */
+        .custom-dropdown-menu { 
+             opacity: 0; 
+             transform: translateY(-10px); 
+             pointer-events: none; 
+             transition: opacity 0.3s ease, transform 0.3s ease; 
+             /* Set initial width to stretch across mobile screen (8px padding from wrapper) */
+             width: calc(100% - 16px); 
+        }
+        .custom-dropdown-menu.open { 
+            opacity: 1; 
+            transform: translateY(0); 
+            pointer-events: auto; 
+        }
+        /* End Mobile Custom Dropdown Styles */
+        
+        .fade-in-section { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .fade-in-section.is-visible { opacity: 1; transform: translateY(0); }
+        .modal { transition: opacity 0.25s ease; }
+        .dotted-separator { height: 1px; background-image: linear-gradient(to right, #4a4a4a 33%, rgba(255,255,255,0) 0%); background-position: bottom; background-size: 4px 1px; background-repeat: repeat-x; border: 0; margin: 2rem 0; }
+        
+ /* --- Pill Button Styling --- */
+.service-nav-btn {
+    background-color: transparent; /* พื้นหลังโปร่งใส */
+    
+    /* แก้ไขกลับเป็น border สีดำ และลบ box-shadow ที่ไม่ต้องการออก */
+    border: 2px solid black;       /* เส้นขอบสีดำ หนา 2px */
+    box-shadow: none;             
+    
+    color: black;                  /* ตัวอักษรสีดำ */
+    padding: 0.5rem 1rem;        
+    border-radius: 9999px;         /* ทำให้มุมโค้งมนเป็นทรงแคปซูล */
+    font-weight: 600;              /* ตัวอักษรหนา (semi-bold) */
+    transition: all 0.3s ease;     
+}
+
+/* สไตล์เมื่อปุ่มถูกเลือก (Active State) */
+.service-nav-btn.active {
+    background-color: black !important; 
+    color: #DFC08E !important;
+    box-shadow: none;
+}
+
+
+/* สไตล์เมื่อนำเมาส์ไปชี้ (Hover State) */
+.service-nav-btn:hover:not(.active) {
+    background-color: #000000; 
+   color: #DFC08E;
+    transform: none;          
+    box-shadow: none;       
+}
+
+/* --- Pill Button Styling (เดิม) --- */
+.service-nav-btn {
+    background-color: transparent; border: 2px solid black; color: black;
+    padding: 0.5rem 1.5rem; border-radius: 9999px; font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+
+/* --- Pagination Dots Styling --- */
+.pagination-dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background-color: #ccc; cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.pagination-dot.active { background-color: black; }
+
+/* --- Styles for showing all pill buttons --- */
+/* Allow buttons to wrap to the next line and add spacing */
+#pill-buttons-inner {
+    flex-wrap: wrap;
+    justify-content: flex-start; /* Or 'center' if you prefer */
+    gap: 8px; /* Adds space between buttons both horizontally and vertically */
+    transition: none; /* Remove sliding transition */
+    transform: none !important; /* Override JS transform style */
+}
+
+/* Remove the horizontal scroll functionality */
+#pill-buttons-wrapper {
+    overflow-x: visible;
+}
+
+/* Hide the previous/next buttons and the pagination dots */
+#pill-prev-btn,
+#pill-next-btn,
+#pill-pagination-dots {
+    display: none;
+}
+
+
+#custom-service-dropdown-fixed #service-dropdown-button {
+    background-color: rgba(224, 197, 169, 1); /* สีพื้นหลังของปุ่มที่เปิด/ปิด Dropdown */
+    border: 2px solid black;
+}
+
+/* [FIX]: Re-style the fixed dropdown menu */
+/* NOTE: This block is now mostly redundant as positioning is handled by JS, but keeping for style inheritance */
+#custom-service-dropdown-fixed .custom-dropdown-menu { 
+    background-color: rgba(224, 197, 169, 1); /* สีพื้นหลังของเมนู */
+    border: 2px solid black; 
+    border-top: none; 
+    
+    /* z-index is controlled by the outer element or set to 10 in custom-dropdown-menu base class now */
+}
+
+#custom-service-dropdown-fixed .custom-dropdown-menu a:hover { 
+    background-color: rgba(0, 0, 0, 0.1); 
+}
+/* === Custom Style for Footer Image Panels === */
+
+.footer-image-panel {
+    height: 500px; /* <-- ปรับความสูงสำหรับ "มือถือ" ที่นี่ */
+}
+
+@media (min-width: 768px) {
+    .footer-image-panel {
+        height: 360px; /* <-- ปรับความสูงสำหรับ "PC" ที่นี่ */
+    }
+}
+/* ================================================
+  --- ปรับขนาดตัวอักษรคำอธิบายสำหรับ PC ---
+  ================================================
+*/
+@media (min-width: 1024px) {
+    /* - .service-content: เลือกเนื้อหาของแต่ละสถานที่
+      - .font-body.text-justify: เลือกแท็ก <p> ที่มีคลาส font-body และ text-justify
+                                ซึ่งเป็นคลาสที่ใช้ในย่อหน้าคำอธิบายของคุณ
+    */
+    .service-content .font-body.text-justify {
+        font-size: 1.4rem; /* 18px (ใหญ่ขึ้นจากเดิมที่ 16px) */
+        line-height: 1.75;   /* เพิ่มความสูงระหว่างบรรทัดให้อ่านง่ายขึ้น */
+    }
+}
+/* ===================================
+   --- ปรับขนาดไอคอน Capacity ---
+   ===================================
+*/
+img[src="webp/icon/2.webp"] {
+    height: 4rem; /* 64px (เล็กลงจากเดิม 5rem/80px) */
+    width: 5rem;  /* 64px (ปรับความกว้างให้สมส่วน) */
+}
+/* ================================================
+   --- Mobile Menu Sub-item Fade-in Animation ---
+   ================================================ */
+
+/* 1. ซ่อนลิงก์ย่อยไว้ตอนแรก และกำหนด transition */
+#mobile-menu .submenu-content a {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out; /* ระยะเวลาที่ใช้ fade in */
+    /* กำหนด transition-delay เล็กน้อย เพื่อให้เริ่ม fade หลังจากกรอบเริ่มเปิด */
+    transition-delay: 0.1s;
+}
+
+/* 2. ทำให้ลิงก์ย่อยแสดงผล (fade in) เมื่อเมนูหลักถูกเปิด (.open) */
+#mobile-menu .submenu-content.open a {
+    opacity: 1;
+}
+
+/* 3. (สำคัญ) แก้ไข overflow ของ .submenu-content ตอนปิด ให้เป็น hidden
+      เพื่อให้แน่ใจว่า animation ของ max-height ทำงานราบรื่น */
+.submenu-content {
+    max-height: 0;
+    overflow-y: hidden; /* แก้จาก visible เป็น hidden */
+    transition: max-height 0.4s ease-in-out;
+}
+/* ไม่ต้องแก้ไข .submenu-content.open เพราะ overflow: visible ถูกต้องแล้ว */
+/* ===================================
+   === คลาสเครื่องมือสำหรับขยับรูป ===
+   =================================== */
+.object-cover-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top; /* ให้แสดง "ส่วนบน" ของรูป */
+}
+.object-cover-bottom {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom; /* ให้แสดง "ส่วนล่าง" ของรูป */
+}
+.object-cover-left {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left; /* ให้แสดง "ฝั่งซ้าย" ของรูป */
+}
+.object-cover-right {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right; /* ให้แสดง "ฝั่งขวา" ของรูป */
+}
+.object-cover-center {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center; /* ให้แสดง "ตรงกลาง" (เหมือน object-cover ปกติ) */
+    /* === START: โค้ดสำหรับเปลี่ยนสี Header ตอนเปิดเมนู === */
+header.header-menu-open {
+    background-image: none !important;
+    background-color:rgba(0, 0, 0, 0.151) !important; /* สีดำ (brand-dark) */
+    transition: background-color 0.3s ease;
+}
+/* === END: โค้ดสำหรับเปลี่ยนสี Header === */
+}
+
+/* === START: โค้ดแสดง Scrollbar ในเมนูมือถือ === */
+
+/* --- สำหรับ Firefox --- */
+#mobile-menu nav {
+    scrollbar-width: thin;  /* ทำให้ scrollbar เล็ก */
+    scrollbar-color: #888 transparent; /* สีตัวเลื่อน / สีพื้นหลัง */
+}
+
+/* --- สำหรับ Chrome, Safari, Edge (WebKit) --- */
+#mobile-menu nav::-webkit-scrollbar {
+    display: block; /* บังคับให้แสดง scrollbar (จากที่เคยซ่อนไว้) */
+    width: 5px;     /* ความกว้างของ scrollbar */
+}
+
+#mobile-menu nav::-webkit-scrollbar-track {
+    background: transparent; /* ทำให้พื้นหลัง track โปร่งใส */
+}
+
+#mobile-menu nav::-webkit-scrollbar-thumb {
+    background-color: #888;    /* สีของตัวเลื่อน (สีเทา) */
+    border-radius: 10px;  /* ทำให้ขอบมน */
+}
+/* === END: โค้ดแสดง Scrollbar === */

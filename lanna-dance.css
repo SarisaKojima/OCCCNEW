@@ -1,0 +1,181 @@
+
+/* === LANNA DANCE PAGE STYLES === */
+
+/* Section 1: Hero Image Collage (REVISED LAYOUT + ASPECT RATIO) */
+.image-collage {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr); 
+    gap: 0;
+    
+    /* --- ส่วนที่แก้ไข --- */
+    /* ลบ height และ min-height ออก แล้วเพิ่ม aspect-ratio แทน */
+    aspect-ratio: 4 / 3; /* กำหนดสัดส่วน กว้าง 4 ส่วน : สูง 3 ส่วน */
+    width: 100%;
+}
+
+/* กฎการจัดวางรูปภาพใหม่ทั้งหมดเพื่อให้ตรงตามดีไซน์
+*/
+.image-collage img:nth-child(1) { grid-column: 1 / 3; grid-row: 1 / 3; } /* รูปการ์ตูนใหญ่ซ้าย */
+.image-collage img:nth-child(2) { grid-column: 3 / 4; grid-row: 1 / 2; } /* รูปบนขวาสุด */
+.image-collage img:nth-child(3) { grid-column: 3 / 4; grid-row: 2 / 3; } /* รูปขวา (ใต้รูปบน) */
+.image-collage img:nth-child(4) { grid-column: 1 / 2; grid-row: 3 / 4; } /* รูปคนถือเทียน */
+.image-collage img:nth-child(5) { grid-column: 2 / 4; grid-row: 3 / 4; } /* รูปพื้นแดง */
+.image-collage img:nth-child(6) { grid-column: 1 / 2; grid-row: 4 / 5; } /* รูปล่างซ้าย */
+.image-collage img:nth-child(7) { grid-column: 2 / 3; grid-row: 4 / 5; } /* รูปแพะ (โต) */
+.image-collage img:nth-child(8) { grid-column: 3 / 4; grid-row: 4 / 5; } /* รูปล่างขวา */
+
+
+/* Section 3 & 4: Dance Grid */
+.dance-grid {
+    border-top: 2px solid black;
+}
+
+.dance-card {
+    display: grid;
+    grid-template-columns: 1fr; /* Stack on mobile */
+    gap: 0; 
+    border-bottom: 2px solid black;
+}
+
+/* คุณสมบัติสำหรับรูปภาพ (มีผลทั้ง Mobile และ Desktop) */
+.dance-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    object-fit: cover;
+    
+    /* === เพิ่มเส้นสีดำด้านล่างสำหรับ Mobile View === */
+    border-bottom: 2px solid black; 
+    /* ============================================= */
+}
+
+/* เพิ่ม padding ให้กับส่วนข้อมูลเต้นรำเพื่อให้ข้อความมีระยะห่าง */
+.dance-info {
+    padding: 2rem;
+}
+
+@media (min-width: 768px) {
+    .dance-card {
+        grid-template-columns: 1fr 1.5fr; /* Side-by-side on desktop */
+    }
+    
+    /* === การแก้ไขเพื่อจัดการเส้นขอบขวาของ Dance Grid บน Desktop === */
+    
+    /* 1. กฎสำหรับเลย์เอาต์ 2 คอลัมน์ (Dance-grid ส่วนใหญ่) */
+    /* เลือกทุกรายการที่เป็นเลขคี่ (1, 3, 5, ...) */
+    .dance-grid.md\:grid-cols-2 > .dance-card:nth-child(odd),
+    /* สำหรับ dance-grid ที่ไม่ได้ระบุคอลัมน์ (และ Tailwind กำหนด default เป็น md:grid-cols-2) */
+    .dance-grid:not(.md\:grid-cols-3) > .dance-card:nth-child(odd) {
+        border-right: 2px solid black; 
+    }
+    
+    /* 2. กฎสำหรับเลย์เอาต์ 3 คอลัมน์ (ส่วน Fawn Hok, Kom Phat, Thong) */
+    /* เลือกทุกรายการ **ยกเว้น** ตัวที่ 3, 6, 9, ... (ตัวที่เป็นตัวสุดท้ายของแถว) */
+    .dance-grid.md\:grid-cols-3 > .dance-card:not(:nth-child(3n)) {
+        border-right: 2px solid black;
+    }
+    
+    /* 3. การตั้งค่าเฉพาะ Desktop สำหรับรูปภาพ: ยกเลิก border-bottom และจัดการ border-right */
+    .dance-card img {
+        /* ยกเลิก border-bottom ที่กำหนดไว้สำหรับ Mobile */
+        border-bottom: none; 
+        
+        /* เพิ่มเส้นสีดำด้านขวาของรูปภาพ สำหรับเลย์เอาต์ 2 คอลัมน์ (รูปภาพจะอยู่คอลัมน์แรก) */
+        border-right: 2px solid black; 
+    }
+    
+    /* 4. **ยกเลิก** border-right ของรูปภาพสำหรับเลย์เอาต์ 3 คอลัมน์ */
+    /* เพราะในเลย์เอาต์ 3 คอลัมน์ เราต้องการให้ dance-card ทั้งบล็อกมีเส้นขอบขวาแทน */
+    .dance-grid.md\:grid-cols-3 .dance-card img {
+        border-right: none;
+    }
+    /* ================================================================================== */
+    
+    /* กำหนด padding ให้กับบล็อกข้อมูลเต้นรำอีกครั้ง (ซึ่งอยู่ในคอลัมน์ที่ 2) */
+    .dance-info {
+        padding-left: 2rem;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+        padding-right: 2rem;
+    }
+    
+}
+/*ปรับตัวอักษรไห้ใหญ่ ส่วน <h3>*/
+.dance-info h3 {
+    font-family: 'Faculty Glyphic', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.dance-info p {
+    font-family: 'IBM Plex Sans Thai', sans-serif;
+    text-align: justify;
+}
+/* === Custom Style for Footer Image Panels === */
+
+.footer-image-panel {
+    height: 500px; /* <-- ปรับความสูงสำหรับ "มือถือ" ที่นี่ */
+}
+
+@media (min-width: 768px) {
+    .footer-image-panel {
+        height: 360px; /* <-- ปรับความสูงสำหรับ "PC" ที่นี่ */
+    }
+}
+/* ================================================
+   --- Mobile Menu Sub-item Fade-in Animation ---
+   ================================================ */
+
+/* 1. ซ่อนลิงก์ย่อยไว้ตอนแรก และกำหนด transition */
+#mobile-menu .submenu-content a {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out; /* ระยะเวลาที่ใช้ fade in */
+    /* กำหนด transition-delay เล็กน้อย เพื่อให้เริ่ม fade หลังจากกรอบเริ่มเปิด */
+    transition-delay: 0.1s;
+}
+
+/* 2. ทำให้ลิงก์ย่อยแสดงผล (fade in) เมื่อเมนูหลักถูกเปิด (.open) */
+#mobile-menu .submenu-content.open a {
+    opacity: 1;
+}
+
+/* 3. (สำคัญ) แก้ไข overflow ของ .submenu-content ตอนปิด ให้เป็น hidden
+      เพื่อให้แน่ใจว่า animation ของ max-height ทำงานราบรื่น */
+.submenu-content {
+    max-height: 0;
+    overflow-y: hidden; /* แก้จาก visible เป็น hidden */
+    transition: max-height 0.4s ease-in-out;
+}
+/* ไม่ต้องแก้ไข .submenu-content.open เพราะ overflow: visible ถูกต้องแล้ว */
+/* === START: โค้ดสำหรับเปลี่ยนสี Header ตอนเปิดเมนู === */
+header.header-menu-open {
+    background-image: none !important;
+    background-color:rgba(0, 0, 0, 0.151) !important; /* สีดำ (brand-dark) */
+    transition: background-color 0.3s ease;
+}
+/* === END: โค้ดสำหรับเปลี่ยนสี Header === */
+
+/* === START: โค้ดแสดง Scrollbar ในเมนูมือถือ === */
+
+/* --- สำหรับ Firefox --- */
+#mobile-menu nav {
+    scrollbar-width: thin;  /* ทำให้ scrollbar เล็ก */
+    scrollbar-color: #888 transparent; /* สีตัวเลื่อน / สีพื้นหลัง */
+}
+
+/* --- สำหรับ Chrome, Safari, Edge (WebKit) --- */
+#mobile-menu nav::-webkit-scrollbar {
+    display: block; /* บังคับให้แสดง scrollbar (จากที่เคยซ่อนไว้) */
+    width: 5px;     /* ความกว้างของ scrollbar */
+}
+
+#mobile-menu nav::-webkit-scrollbar-track {
+    background: transparent; /* ทำให้พื้นหลัง track โปร่งใส */
+}
+
+#mobile-menu nav::-webkit-scrollbar-thumb {
+    background-color: #888;    /* สีของตัวเลื่อน (สีเทา) */
+    border-radius: 10px;  /* ทำให้ขอบมน */
+}
+/* === END: โค้ดแสดง Scrollbar === */

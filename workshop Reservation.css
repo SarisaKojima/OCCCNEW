@@ -1,0 +1,251 @@
+ :root {
+            --brand-dark: #000000;
+            --font-heading: 'Faculty Glyphic', serif;
+            --font-body: 'Outfit', sans-serif;
+            --font-thai: 'IBM Plex Sans Thai', sans-serif;
+            --legacy-dark: #c62828;
+            --heritage-dark: #2e7d32;
+            --classic-dark: #f9a825;
+            --show-dark: #6a1b9a;
+            --vegetarian-dark: #ef6c00;
+            --halal-dark: #00695c;
+        }
+
+        body {
+            background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: var(--font-body);
+        }
+        
+        .font-heading { font-family: var(--font-heading); }
+        .font-body { font-family: var(--font-body); }
+        .font-thai { font-family: var(--font-thai); }
+
+        /* === โค้ดที่แก้ไขสมบูรณ์แล้ว (ใช้ชุดนี้ชุดเดียว) === */
+        .reservation-grid {
+            display: grid;
+            /* แก้ไขบรรทัดนี้: เพิ่มค่า minmax จาก 300px เป็น 420px หรือตามที่คุณต้องการ */
+            grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+            gap: 70px; /* เพิ่มช่องว่างระหว่างกล่องเล็กน้อย */
+            padding: 2rem;
+            max-width: 1700px; /* เพิ่มความกว้างสูงสุดเพื่อให้รองรับกล่องที่ใหญ่ขึ้น */
+            margin: 0 auto;
+            justify-content: center;
+            }
+     
+        .package-card {
+            border: 2px solid var(--brand-dark);
+            background-color: transparent;
+            display: flex;
+            flex-direction: column;
+        }
+        
+          /* อาจจะปรับความสูงของรูปภาพให้สมดุลกับความกว้างที่เพิ่มขึ้นด้วย */
+            .package-card img {
+            width: 100%;
+            height: 250px; /* เพิ่มความสูงของรูปภาพ */
+            object-fit: cover;
+            }
+
+        .package-content {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        
+        .card-header {
+            text-align: center;
+            padding: 1rem;
+            border-bottom: 2px solid var(--brand-dark);
+        }
+
+        .card-header h3 {
+            margin: 0;
+            font-size: 1em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .card-body {
+            display: flex;
+            flex-grow: 1;
+        }
+
+        .card-details {
+            flex: 1;
+            padding: 1rem;
+            min-height: 90px;
+        }
+        
+        .package-card p.description {
+            font-size: 0.9em;
+            color: #444;
+        }
+
+        .price-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 1rem;
+            border-left: 2px solid var(--brand-dark);
+        }
+        
+        .price-item:not(:last-child) { margin-bottom: 0.5rem; }
+        .price-label { font-size: 1.1em; font-weight: bold; }
+        .price-value { font-size: 1.5em; font-weight: bold; }
+        
+        .card-footer {
+            padding: 1rem;
+            border-top: 2px solid var(--brand-dark);
+            text-align: center;
+        }
+
+        .btn-card {
+            display: inline-block;
+            padding: 12px;
+            color: white;
+            text-decoration: none;
+            border-radius: 999px;
+            border: 2px solid var(--brand-dark);
+            font-weight: bold;
+            min-width: 200px;
+        }
+        
+        .card-legacy .price-value, .card-legacy a { color: var(--legacy-dark); }
+        .card-legacy .btn-card { background-color: var(--legacy-dark); }
+        .card-heritage .price-value { color: var(--heritage-dark); }
+        .card-heritage .btn-card { background-color: var(--heritage-dark); }
+        .card-classic .price-value { color: var(--classic-dark); }
+        .card-classic .btn-card { background-color: var(--classic-dark); }
+        .card-show .price-value { color: var(--show-dark); }
+        .card-show .btn-card { background-color: var(--show-dark); }
+        .card-vegetarian .price-value { color: var(--vegetarian-dark); }
+        .card-vegetarian .btn-card { background-color: var(--vegetarian-dark); }
+        .card-halal .price-value { color: var(--halal-dark); }
+        .card-halal .btn-card { background-color: var(--halal-dark); }
+        
+        .booking-policies {
+            padding: 2rem;
+            border-top: 2px solid var(--brand-dark);
+        }
+        .booking-policies h2, .booking-policies li {
+            text-shadow: 1px 1px 2px white;
+        }
+        .booking-policies h2 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 1rem;
+        }
+        .booking-policies ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .booking-policies li {
+            margin-bottom: 1rem;
+        }
+  /* === Code for iPad / Tablet Display === */
+@media screen and (min-width: 768px) and (max-width: 1200px) {
+
+    /* 1. ปรับการจัดเรียงการ์ดให้เหมือน PC */
+    .reservation-grid {
+        /* ลดขนาดขั้นต่ำของการ์ดและช่องว่างเพื่อให้แสดงผล 2-3 คอลัมน์ได้ */
+        grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+        gap: 30px;
+        padding: 1.5rem; /* ลด padding เล็กน้อย */
+    }
+
+    /* 2. ลดขนาดหัวข้อที่ใหญ่เกินไป */
+    /* สำหรับหัวข้อ "CULTURAL WORKSHOP" และ "LANNA HERITAGE WORKSHOPS" */
+    h1.text-4xl, h2.text-4xl {
+        font-size: 2rem; /* ลดขนาดฟอนต์ลง */
+    }
+
+    /* สำหรับหัวข้อ "BOOKING CANCELATION POLICIES" */
+    .booking-policies h2 {
+        font-size: 1.75em; /* ลดขนาดฟอนต์ลง */
+    }
+
+    /* 3. ปรับขนาดรูปภาพในการ์ดให้เหมาะสม */
+    .package-card img {
+        height: 200px; /* ลดความสูงของรูปภาพเล็กน้อย */
+    }
+}
+/* === Code for Mobile Phone Display === */
+@media screen and (max-width: 767px) {
+    .reservation-grid {
+        /* บังคับให้แสดงผล 1 คอลัมน์ และความกว้างพอดีกับจอ */
+        grid-template-columns: 1fr;
+        gap: 20px;       /* ลดช่องว่างลงสำหรับมือถือ */
+        padding: 1rem;   /* ลดระยะขอบลงสำหรับมือถือ */
+    }
+}
+/* === Custom Style for Footer Image Panels === */
+
+.footer-image-panel {
+    height: 500px; /* <-- ปรับความสูงสำหรับ "มือถือ" ที่นี่ */
+}
+
+@media (min-width: 768px) {
+    .footer-image-panel {
+        height: 360px; /* <-- ปรับความสูงสำหรับ "PC" ที่นี่ */
+    }
+}
+/* ================================================
+   --- Mobile Menu Sub-item Fade-in Animation ---
+   ================================================ */
+
+/* 1. ซ่อนลิงก์ย่อยไว้ตอนแรก และกำหนด transition */
+#mobile-menu .submenu-content a {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out; /* ระยะเวลาที่ใช้ fade in */
+    /* กำหนด transition-delay เล็กน้อย เพื่อให้เริ่ม fade หลังจากกรอบเริ่มเปิด */
+    transition-delay: 0.1s;
+}
+
+/* 2. ทำให้ลิงก์ย่อยแสดงผล (fade in) เมื่อเมนูหลักถูกเปิด (.open) */
+#mobile-menu .submenu-content.open a {
+    opacity: 1;
+}
+
+/* 3. (สำคัญ) แก้ไข overflow ของ .submenu-content ตอนปิด ให้เป็น hidden
+      เพื่อให้แน่ใจว่า animation ของ max-height ทำงานราบรื่น */
+.submenu-content {
+    max-height: 0;
+    overflow-y: hidden; /* แก้จาก visible เป็น hidden */
+    transition: max-height 0.4s ease-in-out;
+}
+/* ไม่ต้องแก้ไข .submenu-content.open เพราะ overflow: visible ถูกต้องแล้ว */
+/* === START: โค้ดสำหรับเปลี่ยนสี Header ตอนเปิดเมนู === */
+header.header-menu-open {
+    background-image: none !important;
+    background-color:rgba(0, 0, 0, 0.151) !important; /* สีดำ (brand-dark) */
+    transition: background-color 0.3s ease;
+}
+/* === END: โค้ดสำหรับเปลี่ยนสี Header === */
+
+/* === START: โค้ดแสดง Scrollbar ในเมนูมือถือ === */
+
+/* --- สำหรับ Firefox --- */
+#mobile-menu nav {
+    scrollbar-width: thin;  /* ทำให้ scrollbar เล็ก */
+    scrollbar-color: #888 transparent; /* สีตัวเลื่อน / สีพื้นหลัง */
+}
+
+/* --- สำหรับ Chrome, Safari, Edge (WebKit) --- */
+#mobile-menu nav::-webkit-scrollbar {
+    display: block; /* บังคับให้แสดง scrollbar (จากที่เคยซ่อนไว้) */
+    width: 5px;     /* ความกว้างของ scrollbar */
+}
+
+#mobile-menu nav::-webkit-scrollbar-track {
+    background: transparent; /* ทำให้พื้นหลัง track โปร่งใส */
+}
+
+#mobile-menu nav::-webkit-scrollbar-thumb {
+    background-color: #888;    /* สีของตัวเลื่อน (สีเทา) */
+    border-radius: 10px;  /* ทำให้ขอบมน */
+}
+/* === END: โค้ดแสดง Scrollbar === */

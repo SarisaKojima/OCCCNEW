@@ -1,0 +1,87 @@
+/* === Experience Page Specific Styles === */
+
+.experience-button {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #D1A55F; /* พื้นหลังโปร่งใส */
+    color: black;                  /* ตัวอักษรสีดำ */
+    font-family: 'Faculty Glyphic', sans-serif;
+    font-weight: bold;
+    padding: 0.75rem 2rem;
+    border-radius: 999px;
+    border: 2px solid black;       /* เพิ่มเส้นขอบสีดำ */
+    transition: background-color 0.2s, color 0.2s;
+    text-align: center;
+}
+
+.experience-button:hover {
+    background-color: black;       /* เมื่อเมาส์ไปวาง พื้นหลังเป็นสีดำ */
+    color: #D1A55F;                  /* เมื่อเมาส์ไปวาง ตัวอักษรเป็นสีขาว */
+}
+/* === Custom Style for Footer Image Panels === */
+
+.footer-image-panel {
+    height: 500px; /* <-- ปรับความสูงสำหรับ "มือถือ" ที่นี่ */
+}
+
+@media (min-width: 768px) {
+    .footer-image-panel {
+        height: 360px; /* <-- ปรับความสูงสำหรับ "PC" ที่นี่ */
+    }
+}
+/* ================================================
+   --- Mobile Menu Sub-item Fade-in Animation ---
+   ================================================ */
+
+/* 1. ซ่อนลิงก์ย่อยไว้ตอนแรก และกำหนด transition */
+#mobile-menu .submenu-content a {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out; /* ระยะเวลาที่ใช้ fade in */
+    /* กำหนด transition-delay เล็กน้อย เพื่อให้เริ่ม fade หลังจากกรอบเริ่มเปิด */
+    transition-delay: 0.1s;
+}
+
+/* 2. ทำให้ลิงก์ย่อยแสดงผล (fade in) เมื่อเมนูหลักถูกเปิด (.open) */
+#mobile-menu .submenu-content.open a {
+    opacity: 1;
+}
+
+/* 3. (สำคัญ) แก้ไข overflow ของ .submenu-content ตอนปิด ให้เป็น hidden
+      เพื่อให้แน่ใจว่า animation ของ max-height ทำงานราบรื่น */
+.submenu-content {
+    max-height: 0;
+    overflow-y: hidden; /* แก้จาก visible เป็น hidden */
+    transition: max-height 0.4s ease-in-out;
+}
+/* ไม่ต้องแก้ไข .submenu-content.open เพราะ overflow: visible ถูกต้องแล้ว */
+/* === START: โค้ดสำหรับเปลี่ยนสี Header ตอนเปิดเมนู === */
+header.header-menu-open {
+    background-image: none !important;
+    background-color:rgba(0, 0, 0, 0.151) !important; /* สีดำ (brand-dark) */
+    transition: background-color 0.3s ease;
+}
+/* === END: โค้ดสำหรับเปลี่ยนสี Header === */
+
+/* === START: โค้ดแสดง Scrollbar ในเมนูมือถือ === */
+
+/* --- สำหรับ Firefox --- */
+#mobile-menu nav {
+    scrollbar-width: thin;  /* ทำให้ scrollbar เล็ก */
+    scrollbar-color: #888 transparent; /* สีตัวเลื่อน / สีพื้นหลัง */
+}
+
+/* --- สำหรับ Chrome, Safari, Edge (WebKit) --- */
+#mobile-menu nav::-webkit-scrollbar {
+    display: block; /* บังคับให้แสดง scrollbar (จากที่เคยซ่อนไว้) */
+    width: 5px;     /* ความกว้างของ scrollbar */
+}
+
+#mobile-menu nav::-webkit-scrollbar-track {
+    background: transparent; /* ทำให้พื้นหลัง track โปร่งใส */
+}
+
+#mobile-menu nav::-webkit-scrollbar-thumb {
+    background-color: #888;    /* สีของตัวเลื่อน (สีเทา) */
+    border-radius: 10px;  /* ทำให้ขอบมน */
+}
+/* === END: โค้ดแสดง Scrollbar === */

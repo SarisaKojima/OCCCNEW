@@ -1,0 +1,448 @@
+/* 1. แถบดำแสดงวันที่ (Trigger) */
+.date-picker-trigger {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    border-radius: 999px; /* Capsule shape */
+    padding: 0.5rem 1rem;
+    width: 100%;
+    border: 2px solid black; /* ขอบดำหนา */
+    font-weight: bold;
+    user-select: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 40;
+    transition: transform 0.1s;
+}
+
+.date-picker-trigger:active {
+    transform: scale(0.98);
+}
+
+/* 2. ลูกศรสีทอง (CSS Shapes) */
+.gold-arrow {
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    background: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.gold-arrow:hover { transform: scale(1.2); }
+
+.gold-arrow.left {
+    border-right: 12px solid #f3e9d9; /* สีครีมทอง */
+}
+
+.gold-arrow.right {
+    border-left: 12px solid #f3e9d9; /* สีครีมทอง */
+}
+
+/* 3. กล่องปฏิทิน (Popup Card) */
+.calendar-popup {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -20px) scale(0.95); /* เริ่มต้น: ลอยขึ้นนิดนึงและเล็กกว่าปกติ */
+    width: 320px;
+    
+    /* --- แก้ไขพื้นหลังเป็นรูปภาพตามที่ขอ --- */
+    background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 1.5rem;
+    z-index: 30; /* อยู่ใต้แถบดำเล็กน้อยตอนแรก แต่ CSS จะดันลงมา */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    
+    /* Animation Properties */
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Effect เด้งดึ๋ง */
+}
+
+/* 4. สถานะตอนเปิด (Active State) - JS จะเติม class นี้ */
+.calendar-popup.active {
+    opacity: 1;
+    visibility: visible;
+    top: 85%; /* เลื่อนลงมาข้างล่างแถบดำ */
+    transform: translate(-50%, 0) scale(1);
+}
+
+/* 5. Header ของปฏิทิน */
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: black;
+    border-bottom: 2px solid rgba(0,0,0,0.1);
+    padding-bottom: 0.5rem;
+}
+
+.calendar-nav-btn {
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: black;
+    background: none;
+    border: none;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+/* 6. Grid วันที่ */
+.calendar-days-names {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+    color: black;
+    font-size: 0.9rem;
+}
+
+.calendar-days-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    row-gap: 8px;
+}
+
+/* 7. สไตล์ของแต่ละวัน */
+.calendar-day {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 36px;
+    width: 36px;
+    margin: 0 auto;
+    cursor: pointer;
+    border-radius: 50%;
+    font-family: 'Times New Roman', serif; /* ฟอนต์แบบทางการ */
+    font-size: 1.1rem;
+    color: black;
+    transition: all 0.2s;
+}
+
+.calendar-day:hover {
+    background-color: rgba(0,0,0,0.1);
+}
+
+/* วันที่ถูกเลือก */
+.calendar-day.selected {
+    background-color: black;
+    color: #f3e9d9;
+    font-weight: bold;
+    border: 2px solid #f3e9d9;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+/* วันปัจจุบัน */
+.calendar-day.today {
+    border: 1.5px solid black;
+}
+
+/* วันอาทิตย์ให้เป็นสีแดง */
+.calendar-day.is-sunday {
+    color: #c93c2e;
+    font-weight: bold;
+}
+
+.calendar-day.is-sunday.selected {
+    color: #f3e9d9; /* ถ้าเลือกวันอาทิตย์ ให้ตัวหนังสือกลับเป็นสีอ่อน */
+    background-color: #c93c2e; /* พื้นหลังแดง */
+    border-color: black;
+}
+
+/* วันของเดือนอื่น */
+.calendar-day.other-month {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* === Other Booking Detail Styles === */
+.booking-detail-card .detail-section {
+    padding: 1.25rem 0;
+    border-bottom: 2px solid black;
+}
+
+/* === REVISED Quantity Selector Style (FINAL) === */
+.quantity-selector {
+    display: flex;
+    border: 2px solid black;
+    border-radius: 999px;
+    overflow: hidden;
+    font-weight: bold;
+}
+
+.quantity-selector button {
+    background-color: black;
+    color: white;
+    padding: 0.25rem 1rem;
+    font-size: 1.5rem;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quantity-selector span {
+    padding: 0.25rem 0.75rem;
+    background-color: transparent;
+    color: black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- REVISED Custom Checkbox --- */
+.custom-checkbox {
+    display: block;
+    position: relative;
+    padding-left: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    user-select: none;
+}
+.custom-checkbox input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+.custom-checkbox .checkmark {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    height: 18px;
+    width: 18px;
+    background-color: transparent;
+    border: 2px solid black;
+    transition: background-color 0.2s;
+}
+.custom-checkbox input:checked ~ .checkmark {
+    background-color: black;
+}
+.custom-checkbox .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+.custom-checkbox input:checked ~ .checkmark:after {
+    display: block;
+}
+.custom-checkbox .checkmark:after {
+    left: 5px;
+    top: 1px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+}
+
+/* === START: Mobile Booking Panel Styles === */
+.half-circle-button {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 60px;
+    background-color: black;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 50;
+    border: 2px solid black;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+#mobile-booking-panel.is-open {
+    transform: translateY(0);
+}
+
+#booking-panel-overlay.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+@media (max-width: 1023px) {
+    #mobile-booking-panel {
+        background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');
+        background-size: cover;
+        background-position: center;
+        max-height: 85vh;
+        overflow-y: auto;
+        border-top: 2px solid black;
+        z-index: 51;
+    }
+    #mobile-booking-panel > div.bg-white {
+        background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+/* === START: Mobile Booking Panel Controls === */
+.panel-header-controls {
+    position: sticky;
+    top: 0;
+    padding: 8px 16px;
+    z-index: 10;
+}
+
+#close-panel-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+.scroll-indicator {
+    width: 50px;
+    height: 5px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 2.5px;
+    margin: 0 auto;
+}
+
+/* === START: Hide Mobile Controls on Desktop/iPad === */
+@media (min-width: 1024px) {
+    .panel-header-controls {
+        display: none;
+    }
+}
+
+/* === Custom Background for Policies on Mobile === */
+@media (max-width: 1023px) {
+    #mobile-booking-panel .border-2.bg-white {
+        background-image: url('https://oldchiangmai.com/wp-content/uploads/2025/06/INNOVATIVE-CULTURAL-COMMUNITY-12.png');
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+/* ปุ่มลูกศรซ้ายขวา Swiper */
+.swiper-button-next,
+.swiper-button-prev {
+    color: #000 !important;
+    --swiper-navigation-size: 20px;
+}
+        
+/* จุดบอกตำแหน่ง (pagination) */
+.swiper-pagination-bullet-active {
+    background-color: #000 !important;
+}
+
+/* === Custom Style for Footer Image Panels === */
+.footer-image-panel {
+    height: 500px;
+}
+
+@media (min-width: 768px) {
+    .footer-image-panel {
+        height: 360px;
+    }
+}
+
+/* --- Mobile Menu Sub-item Fade-in Animation --- */
+#mobile-menu .submenu-content a {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+    transition-delay: 0.1s;
+}
+
+#mobile-menu .submenu-content.open a {
+    opacity: 1;
+}
+
+.submenu-content {
+    max-height: 0;
+    overflow-y: hidden;
+    transition: max-height 0.4s ease-in-out;
+}
+
+/* === Header Color Change on Open === */
+header.header-menu-open {
+    background-image: none !important;
+    background-color:rgba(0, 0, 0, 0.151) !important;
+    transition: background-color 0.3s ease;
+}
+
+/* === Scrollbar in Mobile Menu === */
+#mobile-menu nav {
+    scrollbar-width: thin;
+    scrollbar-color: #888 transparent;
+}
+
+#mobile-menu nav::-webkit-scrollbar {
+    display: block;
+    width: 5px;
+}
+
+#mobile-menu nav::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#mobile-menu nav::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 10px;
+}
+
+/* === เพิ่มส่วนนี้ต่อท้ายไฟล์ CSS === */
+
+/* 1. ปรับสไตล์ปุ่มเลือกอาหาร (Radio Button) ให้เป็นสีดำเมื่อเลือก */
+.custom-checkbox input:checked ~ .checkmark {
+    background-color: black !important;
+    border-color: black !important;
+}
+
+/* ทำให้ตัวหนังสือของตัวเลือกที่ถูกเลือก หนาและชัดเจน */
+.custom-checkbox input:checked ~ span:last-child {
+    color: black;
+    font-weight: 700;
+}
+
+/* 2. ปรับสไตล์ปุ่ม RESERVE NOW */
+#reserve-btn {
+    transition: all 0.3s ease;
+    background-color: black !important; /* Force black always */
+    color: white !important;
+}
+
+/* สถานะ Disabled (กดไม่ได้) - ไม่เปลี่ยนสี แต่ใช้ opacity */
+#reserve-btn:disabled {
+    opacity: 0.5; /* จางลง */
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* สถานะ Enabled (กดได้) */
+#reserve-btn:not(:disabled) {
+    opacity: 1 !important;
+    cursor: pointer;
+}
